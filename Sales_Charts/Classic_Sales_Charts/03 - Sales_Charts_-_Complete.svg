@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Sales Charts - Complete</title>
+<desc>donut chart for Sales Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E5F5F2'/>
+<rect x='0' y='0' width='14' height='104' fill='#2BAB85'/>
+<text x='52' y='66' font-family='Parchment' font-size='32' font-weight='bold' fill='#145C46'>Sales Charts - Complete</text>
+<text x='1150' y='66' text-anchor='end' font-family='Parchment' font-size='16' fill='#5B8D49'>Donut chart</text>
+<path d='M 420.0 195.0 A 235.0 235.0 0 0 1 640.6 348.9 L 542.0 385.1 A 130.0 130.0 0 0 0 420.0 300.0 Z' fill='#2BAB85' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 640.6 348.9 A 235.0 235.0 0 0 1 503.2 649.8 L 466.0 551.6 A 130.0 130.0 0 0 0 542.0 385.1 Z' fill='#A2CBEC' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 503.2 649.8 A 235.0 235.0 0 0 1 212.2 539.7 L 305.0 490.7 A 130.0 130.0 0 0 0 466.0 551.6 Z' fill='#145C46' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 212.2 539.7 A 235.0 235.0 0 0 1 420.0 195.0 L 420.0 300.0 A 130.0 130.0 0 0 0 305.0 490.7 Z' fill='#8AD0BB' stroke='#FFFFFF' stroke-width='4'/>
+<text x='420.0' y='418.0' text-anchor='middle' font-family='Parchment' font-size='32' font-weight='bold' fill='#145C46'>165</text>
+<text x='420.0' y='458.0' text-anchor='middle' font-family='Parchment' font-size='16' fill='#5B8D49'>Total</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#2BAB85'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Parchment' font-size='19' fill='#5B8D49'>Q1</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Parchment' font-size='19' font-weight='bold' fill='#145C46'>19%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#A2CBEC'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Parchment' font-size='19' fill='#5B8D49'>Q2</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Parchment' font-size='19' font-weight='bold' fill='#145C46'>25%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#145C46'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Parchment' font-size='19' fill='#5B8D49'>Q3</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Parchment' font-size='19' font-weight='bold' fill='#145C46'>23%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#8AD0BB'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Parchment' font-size='19' fill='#5B8D49'>Q4</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Parchment' font-size='19' font-weight='bold' fill='#145C46'>33%</text>
+</svg>

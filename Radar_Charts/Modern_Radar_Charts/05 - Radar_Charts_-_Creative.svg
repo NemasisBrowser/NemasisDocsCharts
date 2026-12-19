@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Radar Charts - Creative</title>
+<desc>radar chart for Radar Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E8F0F2'/>
+<rect x='0' y='0' width='14' height='104' fill='#3B8591'/>
+<text x='52' y='66' font-family='Cooper Black' font-size='32' font-weight='bold' fill='#1C444A'>Radar Charts - Creative</text>
+<text x='1150' y='66' text-anchor='end' font-family='Cooper Black' font-size='16' fill='#1F844E'>Radar chart</text>
+<polygon points='600.0,381.2 655.9,421.8 634.5,487.5 565.5,487.5 544.1,421.8' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<polygon points='600.0,322.5 711.7,403.7 669.1,535.1 530.9,535.1 488.3,403.7' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<polygon points='600.0,263.8 767.6,385.5 703.6,582.6 496.4,582.6 432.4,385.5' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<polygon points='600.0,205.0 823.5,367.4 738.1,630.1 461.9,630.1 376.5,367.4' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<line x1='600.0' y1='440.0' x2='600.0' y2='205.0' stroke='#D1D5DB' stroke-width='2'/>
+<text x='600.0' y='163.0' text-anchor='middle' dominant-baseline='middle' font-family='Cooper Black' font-size='17' fill='#1F844E'>North</text>
+<line x1='600.0' y1='440.0' x2='823.5' y2='367.4' stroke='#D1D5DB' stroke-width='2'/>
+<text x='867.2' y='354.4' text-anchor='start' dominant-baseline='middle' font-family='Cooper Black' font-size='17' fill='#1F844E'>South</text>
+<line x1='600.0' y1='440.0' x2='738.1' y2='630.1' stroke='#D1D5DB' stroke-width='2'/>
+<text x='765.2' y='664.1' text-anchor='start' dominant-baseline='middle' font-family='Cooper Black' font-size='17' fill='#1F844E'>East</text>
+<line x1='600.0' y1='440.0' x2='461.9' y2='630.1' stroke='#D1D5DB' stroke-width='2'/>
+<text x='434.8' y='664.1' text-anchor='end' dominant-baseline='middle' font-family='Cooper Black' font-size='17' fill='#1F844E'>West</text>
+<line x1='600.0' y1='440.0' x2='376.5' y2='367.4' stroke='#D1D5DB' stroke-width='2'/>
+<text x='332.8' y='354.4' text-anchor='end' dominant-baseline='middle' font-family='Cooper Black' font-size='17' fill='#1F844E'>Central</text>
+<polygon points='600.0,226.4 735.5,396.0 704.6,584.0 534.2,530.5 450.0,391.3' fill='#3B8591' fill-opacity='0.35' stroke='#3B8591' stroke-width='5'/>
+<circle cx='600.0' cy='226.4' r='9' fill='#59C5AF' stroke='#FFFFFF' stroke-width='3'/>
+<circle cx='735.5' cy='396.0' r='9' fill='#59C5AF' stroke='#FFFFFF' stroke-width='3'/>
+<circle cx='704.6' cy='584.0' r='9' fill='#59C5AF' stroke='#FFFFFF' stroke-width='3'/>
+<circle cx='534.2' cy='530.5' r='9' fill='#59C5AF' stroke='#FFFFFF' stroke-width='3'/>
+<circle cx='450.0' cy='391.3' r='9' fill='#59C5AF' stroke='#FFFFFF' stroke-width='3'/>
+</svg>

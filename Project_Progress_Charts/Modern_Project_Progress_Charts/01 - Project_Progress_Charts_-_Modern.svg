@@ -1,0 +1,41 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Project Progress Charts - Modern</title>
+<desc>scatter chart for Project Progress Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EAF1EE'/>
+<rect x='0' y='0' width='14' height='104' fill='#408263'/>
+<text x='52' y='66' font-family='Castellar' font-size='32' font-weight='bold' fill='#1C3F2F'>Project Progress Charts - Modern</text>
+<text x='1150' y='66' text-anchor='end' font-family='Castellar' font-size='16' fill='#808D49'>Scatter chart</text>
+<line x1='130.0' y1='174.0' x2='1110.0' y2='174.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='174.0' text-anchor='end' dominant-baseline='middle' font-family='Castellar' font-size='13' fill='#6B7280'>48.3</text>
+<line x1='130.0' y1='300.5' x2='1110.0' y2='300.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='300.5' text-anchor='end' dominant-baseline='middle' font-family='Castellar' font-size='13' fill='#6B7280'>36.2</text>
+<line x1='130.0' y1='427.0' x2='1110.0' y2='427.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Castellar' font-size='13' fill='#6B7280'>24.1</text>
+<line x1='130.0' y1='553.5' x2='1110.0' y2='553.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='553.5' text-anchor='end' dominant-baseline='middle' font-family='Castellar' font-size='13' fill='#6B7280'>12.1</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='680.0' text-anchor='end' dominant-baseline='middle' font-family='Castellar' font-size='13' fill='#6B7280'>0</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#1C3F2F' stroke-width='3'/>
+<line x1='228.0' y1='240.0' x2='228.0' y2='680.0' stroke='#408263' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='228.0' cy='240.0' r='17' fill='#408263' stroke='#1C3F2F' stroke-width='2'/>
+<text x='228.0' y='208.0' text-anchor='middle' font-family='Castellar' font-size='16' font-weight='bold' fill='#1C3F2F'>42</text>
+<text x='228.0' y='712.0' text-anchor='middle' font-family='Castellar' font-size='16' fill='#808D49'>North</text>
+<line x1='424.0' y1='386.7' x2='424.0' y2='680.0' stroke='#62BC74' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='424.0' cy='386.7' r='17' fill='#62BC74' stroke='#1C3F2F' stroke-width='2'/>
+<text x='424.0' y='354.7' text-anchor='middle' font-family='Castellar' font-size='16' font-weight='bold' fill='#1C3F2F'>28</text>
+<text x='424.0' y='712.0' text-anchor='middle' font-family='Castellar' font-size='16' fill='#808D49'>South</text>
+<line x1='620.0' y1='313.3' x2='620.0' y2='680.0' stroke='#1C3F2F' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='620.0' cy='313.3' r='17' fill='#1C3F2F' stroke='#1C3F2F' stroke-width='2'/>
+<text x='620.0' y='281.3' text-anchor='middle' font-family='Castellar' font-size='16' font-weight='bold' fill='#1C3F2F'>35</text>
+<text x='620.0' y='712.0' text-anchor='middle' font-family='Castellar' font-size='16' fill='#808D49'>East</text>
+<line x1='816.0' y1='449.5' x2='816.0' y2='680.0' stroke='#95BAA9' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='816.0' cy='449.5' r='17' fill='#95BAA9' stroke='#1C3F2F' stroke-width='2'/>
+<text x='816.0' y='417.5' text-anchor='middle' font-family='Castellar' font-size='16' font-weight='bold' fill='#1C3F2F'>22</text>
+<text x='816.0' y='712.0' text-anchor='middle' font-family='Castellar' font-size='16' fill='#808D49'>West</text>
+<line x1='1012.0' y1='355.2' x2='1012.0' y2='680.0' stroke='#49905B' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='1012.0' cy='355.2' r='17' fill='#49905B' stroke='#1C3F2F' stroke-width='2'/>
+<text x='1012.0' y='323.2' text-anchor='middle' font-family='Castellar' font-size='16' font-weight='bold' fill='#1C3F2F'>31</text>
+<text x='1012.0' y='712.0' text-anchor='middle' font-family='Castellar' font-size='16' fill='#808D49'>Central</text>
+<line x1='130.0' y1='174.0' x2='130.0' y2='680.0' stroke='#1C3F2F' stroke-width='3'/>
+</svg>

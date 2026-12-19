@@ -1,0 +1,34 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Project Progress Charts - Formal</title>
+<desc>pie chart for Project Progress Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#F6EAE5'/>
+<rect x='0' y='0' width='14' height='104' fill='#D46E49'/>
+<text x='52' y='66' font-family='Microsoft PhagsPa' font-size='32' font-weight='bold' fill='#773118'>Project Progress Charts - Formal</text>
+<text x='1150' y='66' text-anchor='end' font-family='Microsoft PhagsPa' font-size='16' fill='#512115'>Pie chart</text>
+<path d='M 420.0 430.0 L 420.0 195.0 A 235.0 235.0 0 0 1 653.8 453.3 Z' fill='#D46E49' stroke='#FFFFFF' stroke-width='4'/>
+<text x='528.0' y='332.2' text-anchor='middle' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='17' font-weight='bold' fill='#FFFFFF'>27%</text>
+<path d='M 420.0 430.0 L 653.8 453.3 A 235.0 235.0 0 0 1 502.3 650.1 Z' fill='#E5AA76' stroke='#FFFFFF' stroke-width='4'/>
+<text x='535.4' y='518.9' text-anchor='middle' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='17' font-weight='bold' fill='#FFFFFF'>18%</text>
+<path d='M 420.0 430.0 L 502.3 650.1 A 235.0 235.0 0 0 1 218.1 550.2 Z' fill='#773118' stroke='#FFFFFF' stroke-width='4'/>
+<text x='371.7' y='567.5' text-anchor='middle' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='17' font-weight='bold' fill='#FFFFFF'>22%</text>
+<path d='M 420.0 430.0 L 218.1 550.2 A 235.0 235.0 0 0 1 198.3 352.1 Z' fill='#E7AF9A' stroke='#FFFFFF' stroke-width='4'/>
+<text x='275.0' y='444.5' text-anchor='middle' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='17' font-weight='bold' fill='#FFFFFF'>14%</text>
+<path d='M 420.0 430.0 L 198.3 352.1 A 235.0 235.0 0 0 1 420.0 195.0 Z' fill='#BE7F55' stroke='#FFFFFF' stroke-width='4'/>
+<text x='335.8' y='311.1' text-anchor='middle' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='17' font-weight='bold' fill='#FFFFFF'>20%</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#D46E49'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' fill='#512115'>North</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' font-weight='bold' fill='#773118'>27%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#E5AA76'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' fill='#512115'>South</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' font-weight='bold' fill='#773118'>18%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#773118'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' fill='#512115'>East</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' font-weight='bold' fill='#773118'>22%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#E7AF9A'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' fill='#512115'>West</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' font-weight='bold' fill='#773118'>14%</text>
+<rect x='780.0' y='460.0' width='26' height='26' rx='6' fill='#BE7F55'/>
+<text x='820.0' y='474.0' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' fill='#512115'>Central</text>
+<text x='1130' y='474.0' text-anchor='end' dominant-baseline='middle' font-family='Microsoft PhagsPa' font-size='19' font-weight='bold' fill='#773118'>20%</text>
+</svg>

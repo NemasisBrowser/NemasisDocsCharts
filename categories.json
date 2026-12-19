@@ -1,0 +1,2128 @@
+{
+  "schema": "creatorwizard-categories-v1",
+  "project": "Charts",
+  "topic": "NemasisDocsCharts",
+  "format": ".svg",
+  "subcategories_enabled": true,
+  "generated_at": "2026-12-19T06:35:51+00:00",
+  "categories": [
+    {
+      "name": "Bar Charts",
+      "slug": "Bar_Charts",
+      "path": "Bar_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Bar Charts",
+          "slug": "Modern_Bar_Charts",
+          "path": "Bar_Charts/Modern_Bar_Charts",
+          "category": "Bar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Bar Charts - Modern",
+              "file_name": "01 - Bar_Charts_-_Modern.svg",
+              "path": "Bar_Charts/Modern_Bar_Charts/01 - Bar_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Bar Charts - Professional",
+              "file_name": "02 - Bar_Charts_-_Professional.svg",
+              "path": "Bar_Charts/Modern_Bar_Charts/02 - Bar_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Bar Charts - Minimal",
+              "file_name": "03 - Bar_Charts_-_Minimal.svg",
+              "path": "Bar_Charts/Modern_Bar_Charts/03 - Bar_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Bar Charts - Classic",
+              "file_name": "04 - Bar_Charts_-_Classic.svg",
+              "path": "Bar_Charts/Modern_Bar_Charts/04 - Bar_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Bar Charts - Creative",
+              "file_name": "05 - Bar_Charts_-_Creative.svg",
+              "path": "Bar_Charts/Modern_Bar_Charts/05 - Bar_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Bar Charts - Executive",
+              "file_name": "06 - Bar_Charts_-_Executive.svg",
+              "path": "Bar_Charts/Modern_Bar_Charts/06 - Bar_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Bar Charts - Simple",
+              "file_name": "07 - Bar_Charts_-_Simple.svg",
+              "path": "Bar_Charts/Modern_Bar_Charts/07 - Bar_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Bar Charts",
+          "slug": "Professional_Bar_Charts",
+          "path": "Bar_Charts/Professional_Bar_Charts",
+          "category": "Bar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Bar Charts - Detailed",
+              "file_name": "01 - Bar_Charts_-_Detailed.svg",
+              "path": "Bar_Charts/Professional_Bar_Charts/01 - Bar_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Bar Charts - Elegant",
+              "file_name": "02 - Bar_Charts_-_Elegant.svg",
+              "path": "Bar_Charts/Professional_Bar_Charts/02 - Bar_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Bar Charts - Compact",
+              "file_name": "03 - Bar_Charts_-_Compact.svg",
+              "path": "Bar_Charts/Professional_Bar_Charts/03 - Bar_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Bar Charts - Bold",
+              "file_name": "04 - Bar_Charts_-_Bold.svg",
+              "path": "Bar_Charts/Professional_Bar_Charts/04 - Bar_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Bar Charts - Clean",
+              "file_name": "05 - Bar_Charts_-_Clean.svg",
+              "path": "Bar_Charts/Professional_Bar_Charts/05 - Bar_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Bar Charts - Formal",
+              "file_name": "06 - Bar_Charts_-_Formal.svg",
+              "path": "Bar_Charts/Professional_Bar_Charts/06 - Bar_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Bar Charts - Friendly",
+              "file_name": "07 - Bar_Charts_-_Friendly.svg",
+              "path": "Bar_Charts/Professional_Bar_Charts/07 - Bar_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Bar Charts",
+          "slug": "Classic_Bar_Charts",
+          "path": "Bar_Charts/Classic_Bar_Charts",
+          "category": "Bar Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Bar Charts - Premium",
+              "file_name": "01 - Bar_Charts_-_Premium.svg",
+              "path": "Bar_Charts/Classic_Bar_Charts/01 - Bar_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Bar Charts - Essential",
+              "file_name": "02 - Bar_Charts_-_Essential.svg",
+              "path": "Bar_Charts/Classic_Bar_Charts/02 - Bar_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Bar Charts - Complete",
+              "file_name": "03 - Bar_Charts_-_Complete.svg",
+              "path": "Bar_Charts/Classic_Bar_Charts/03 - Bar_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Bar Charts - Starter",
+              "file_name": "04 - Bar_Charts_-_Starter.svg",
+              "path": "Bar_Charts/Classic_Bar_Charts/04 - Bar_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Bar Charts - Deluxe",
+              "file_name": "05 - Bar_Charts_-_Deluxe.svg",
+              "path": "Bar_Charts/Classic_Bar_Charts/05 - Bar_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Bar Charts - Custom",
+              "file_name": "06 - Bar_Charts_-_Custom.svg",
+              "path": "Bar_Charts/Classic_Bar_Charts/06 - Bar_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Line Charts",
+      "slug": "Line_Charts",
+      "path": "Line_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Line Charts",
+          "slug": "Modern_Line_Charts",
+          "path": "Line_Charts/Modern_Line_Charts",
+          "category": "Line Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Line Charts - Modern",
+              "file_name": "01 - Line_Charts_-_Modern.svg",
+              "path": "Line_Charts/Modern_Line_Charts/01 - Line_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Line Charts - Professional",
+              "file_name": "02 - Line_Charts_-_Professional.svg",
+              "path": "Line_Charts/Modern_Line_Charts/02 - Line_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Line Charts - Minimal",
+              "file_name": "03 - Line_Charts_-_Minimal.svg",
+              "path": "Line_Charts/Modern_Line_Charts/03 - Line_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Line Charts - Classic",
+              "file_name": "04 - Line_Charts_-_Classic.svg",
+              "path": "Line_Charts/Modern_Line_Charts/04 - Line_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Line Charts - Creative",
+              "file_name": "05 - Line_Charts_-_Creative.svg",
+              "path": "Line_Charts/Modern_Line_Charts/05 - Line_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Line Charts - Executive",
+              "file_name": "06 - Line_Charts_-_Executive.svg",
+              "path": "Line_Charts/Modern_Line_Charts/06 - Line_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Line Charts - Simple",
+              "file_name": "07 - Line_Charts_-_Simple.svg",
+              "path": "Line_Charts/Modern_Line_Charts/07 - Line_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Line Charts",
+          "slug": "Professional_Line_Charts",
+          "path": "Line_Charts/Professional_Line_Charts",
+          "category": "Line Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Line Charts - Detailed",
+              "file_name": "01 - Line_Charts_-_Detailed.svg",
+              "path": "Line_Charts/Professional_Line_Charts/01 - Line_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Line Charts - Elegant",
+              "file_name": "02 - Line_Charts_-_Elegant.svg",
+              "path": "Line_Charts/Professional_Line_Charts/02 - Line_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Line Charts - Compact",
+              "file_name": "03 - Line_Charts_-_Compact.svg",
+              "path": "Line_Charts/Professional_Line_Charts/03 - Line_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Line Charts - Bold",
+              "file_name": "04 - Line_Charts_-_Bold.svg",
+              "path": "Line_Charts/Professional_Line_Charts/04 - Line_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Line Charts - Clean",
+              "file_name": "05 - Line_Charts_-_Clean.svg",
+              "path": "Line_Charts/Professional_Line_Charts/05 - Line_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Line Charts - Formal",
+              "file_name": "06 - Line_Charts_-_Formal.svg",
+              "path": "Line_Charts/Professional_Line_Charts/06 - Line_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Line Charts - Friendly",
+              "file_name": "07 - Line_Charts_-_Friendly.svg",
+              "path": "Line_Charts/Professional_Line_Charts/07 - Line_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Line Charts",
+          "slug": "Classic_Line_Charts",
+          "path": "Line_Charts/Classic_Line_Charts",
+          "category": "Line Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Line Charts - Premium",
+              "file_name": "01 - Line_Charts_-_Premium.svg",
+              "path": "Line_Charts/Classic_Line_Charts/01 - Line_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Line Charts - Essential",
+              "file_name": "02 - Line_Charts_-_Essential.svg",
+              "path": "Line_Charts/Classic_Line_Charts/02 - Line_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Line Charts - Complete",
+              "file_name": "03 - Line_Charts_-_Complete.svg",
+              "path": "Line_Charts/Classic_Line_Charts/03 - Line_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Line Charts - Starter",
+              "file_name": "04 - Line_Charts_-_Starter.svg",
+              "path": "Line_Charts/Classic_Line_Charts/04 - Line_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Line Charts - Deluxe",
+              "file_name": "05 - Line_Charts_-_Deluxe.svg",
+              "path": "Line_Charts/Classic_Line_Charts/05 - Line_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Line Charts - Custom",
+              "file_name": "06 - Line_Charts_-_Custom.svg",
+              "path": "Line_Charts/Classic_Line_Charts/06 - Line_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Pie Charts",
+      "slug": "Pie_Charts",
+      "path": "Pie_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Pie Charts",
+          "slug": "Modern_Pie_Charts",
+          "path": "Pie_Charts/Modern_Pie_Charts",
+          "category": "Pie Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Pie Charts - Modern",
+              "file_name": "01 - Pie_Charts_-_Modern.svg",
+              "path": "Pie_Charts/Modern_Pie_Charts/01 - Pie_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Pie Charts - Professional",
+              "file_name": "02 - Pie_Charts_-_Professional.svg",
+              "path": "Pie_Charts/Modern_Pie_Charts/02 - Pie_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Pie Charts - Minimal",
+              "file_name": "03 - Pie_Charts_-_Minimal.svg",
+              "path": "Pie_Charts/Modern_Pie_Charts/03 - Pie_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Pie Charts - Classic",
+              "file_name": "04 - Pie_Charts_-_Classic.svg",
+              "path": "Pie_Charts/Modern_Pie_Charts/04 - Pie_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Pie Charts - Creative",
+              "file_name": "05 - Pie_Charts_-_Creative.svg",
+              "path": "Pie_Charts/Modern_Pie_Charts/05 - Pie_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Pie Charts - Executive",
+              "file_name": "06 - Pie_Charts_-_Executive.svg",
+              "path": "Pie_Charts/Modern_Pie_Charts/06 - Pie_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Pie Charts - Simple",
+              "file_name": "07 - Pie_Charts_-_Simple.svg",
+              "path": "Pie_Charts/Modern_Pie_Charts/07 - Pie_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Pie Charts",
+          "slug": "Professional_Pie_Charts",
+          "path": "Pie_Charts/Professional_Pie_Charts",
+          "category": "Pie Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Pie Charts - Detailed",
+              "file_name": "01 - Pie_Charts_-_Detailed.svg",
+              "path": "Pie_Charts/Professional_Pie_Charts/01 - Pie_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Pie Charts - Elegant",
+              "file_name": "02 - Pie_Charts_-_Elegant.svg",
+              "path": "Pie_Charts/Professional_Pie_Charts/02 - Pie_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Pie Charts - Compact",
+              "file_name": "03 - Pie_Charts_-_Compact.svg",
+              "path": "Pie_Charts/Professional_Pie_Charts/03 - Pie_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Pie Charts - Bold",
+              "file_name": "04 - Pie_Charts_-_Bold.svg",
+              "path": "Pie_Charts/Professional_Pie_Charts/04 - Pie_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Pie Charts - Clean",
+              "file_name": "05 - Pie_Charts_-_Clean.svg",
+              "path": "Pie_Charts/Professional_Pie_Charts/05 - Pie_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Pie Charts - Formal",
+              "file_name": "06 - Pie_Charts_-_Formal.svg",
+              "path": "Pie_Charts/Professional_Pie_Charts/06 - Pie_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Pie Charts - Friendly",
+              "file_name": "07 - Pie_Charts_-_Friendly.svg",
+              "path": "Pie_Charts/Professional_Pie_Charts/07 - Pie_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Pie Charts",
+          "slug": "Classic_Pie_Charts",
+          "path": "Pie_Charts/Classic_Pie_Charts",
+          "category": "Pie Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Pie Charts - Premium",
+              "file_name": "01 - Pie_Charts_-_Premium.svg",
+              "path": "Pie_Charts/Classic_Pie_Charts/01 - Pie_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Pie Charts - Essential",
+              "file_name": "02 - Pie_Charts_-_Essential.svg",
+              "path": "Pie_Charts/Classic_Pie_Charts/02 - Pie_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Pie Charts - Complete",
+              "file_name": "03 - Pie_Charts_-_Complete.svg",
+              "path": "Pie_Charts/Classic_Pie_Charts/03 - Pie_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Pie Charts - Starter",
+              "file_name": "04 - Pie_Charts_-_Starter.svg",
+              "path": "Pie_Charts/Classic_Pie_Charts/04 - Pie_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Pie Charts - Deluxe",
+              "file_name": "05 - Pie_Charts_-_Deluxe.svg",
+              "path": "Pie_Charts/Classic_Pie_Charts/05 - Pie_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Pie Charts - Custom",
+              "file_name": "06 - Pie_Charts_-_Custom.svg",
+              "path": "Pie_Charts/Classic_Pie_Charts/06 - Pie_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Donut Charts",
+      "slug": "Donut_Charts",
+      "path": "Donut_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Donut Charts",
+          "slug": "Modern_Donut_Charts",
+          "path": "Donut_Charts/Modern_Donut_Charts",
+          "category": "Donut Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Donut Charts - Modern",
+              "file_name": "01 - Donut_Charts_-_Modern.svg",
+              "path": "Donut_Charts/Modern_Donut_Charts/01 - Donut_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Donut Charts - Professional",
+              "file_name": "02 - Donut_Charts_-_Professional.svg",
+              "path": "Donut_Charts/Modern_Donut_Charts/02 - Donut_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Donut Charts - Minimal",
+              "file_name": "03 - Donut_Charts_-_Minimal.svg",
+              "path": "Donut_Charts/Modern_Donut_Charts/03 - Donut_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Donut Charts - Classic",
+              "file_name": "04 - Donut_Charts_-_Classic.svg",
+              "path": "Donut_Charts/Modern_Donut_Charts/04 - Donut_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Donut Charts - Creative",
+              "file_name": "05 - Donut_Charts_-_Creative.svg",
+              "path": "Donut_Charts/Modern_Donut_Charts/05 - Donut_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Donut Charts - Executive",
+              "file_name": "06 - Donut_Charts_-_Executive.svg",
+              "path": "Donut_Charts/Modern_Donut_Charts/06 - Donut_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Donut Charts - Simple",
+              "file_name": "07 - Donut_Charts_-_Simple.svg",
+              "path": "Donut_Charts/Modern_Donut_Charts/07 - Donut_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Donut Charts",
+          "slug": "Professional_Donut_Charts",
+          "path": "Donut_Charts/Professional_Donut_Charts",
+          "category": "Donut Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Donut Charts - Detailed",
+              "file_name": "01 - Donut_Charts_-_Detailed.svg",
+              "path": "Donut_Charts/Professional_Donut_Charts/01 - Donut_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Donut Charts - Elegant",
+              "file_name": "02 - Donut_Charts_-_Elegant.svg",
+              "path": "Donut_Charts/Professional_Donut_Charts/02 - Donut_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Donut Charts - Compact",
+              "file_name": "03 - Donut_Charts_-_Compact.svg",
+              "path": "Donut_Charts/Professional_Donut_Charts/03 - Donut_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Donut Charts - Bold",
+              "file_name": "04 - Donut_Charts_-_Bold.svg",
+              "path": "Donut_Charts/Professional_Donut_Charts/04 - Donut_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Donut Charts - Clean",
+              "file_name": "05 - Donut_Charts_-_Clean.svg",
+              "path": "Donut_Charts/Professional_Donut_Charts/05 - Donut_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Donut Charts - Formal",
+              "file_name": "06 - Donut_Charts_-_Formal.svg",
+              "path": "Donut_Charts/Professional_Donut_Charts/06 - Donut_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Donut Charts - Friendly",
+              "file_name": "07 - Donut_Charts_-_Friendly.svg",
+              "path": "Donut_Charts/Professional_Donut_Charts/07 - Donut_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Donut Charts",
+          "slug": "Classic_Donut_Charts",
+          "path": "Donut_Charts/Classic_Donut_Charts",
+          "category": "Donut Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Donut Charts - Premium",
+              "file_name": "01 - Donut_Charts_-_Premium.svg",
+              "path": "Donut_Charts/Classic_Donut_Charts/01 - Donut_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Donut Charts - Essential",
+              "file_name": "02 - Donut_Charts_-_Essential.svg",
+              "path": "Donut_Charts/Classic_Donut_Charts/02 - Donut_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Donut Charts - Complete",
+              "file_name": "03 - Donut_Charts_-_Complete.svg",
+              "path": "Donut_Charts/Classic_Donut_Charts/03 - Donut_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Donut Charts - Starter",
+              "file_name": "04 - Donut_Charts_-_Starter.svg",
+              "path": "Donut_Charts/Classic_Donut_Charts/04 - Donut_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Donut Charts - Deluxe",
+              "file_name": "05 - Donut_Charts_-_Deluxe.svg",
+              "path": "Donut_Charts/Classic_Donut_Charts/05 - Donut_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Donut Charts - Custom",
+              "file_name": "06 - Donut_Charts_-_Custom.svg",
+              "path": "Donut_Charts/Classic_Donut_Charts/06 - Donut_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Area Charts",
+      "slug": "Area_Charts",
+      "path": "Area_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Area Charts",
+          "slug": "Modern_Area_Charts",
+          "path": "Area_Charts/Modern_Area_Charts",
+          "category": "Area Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Area Charts - Modern",
+              "file_name": "01 - Area_Charts_-_Modern.svg",
+              "path": "Area_Charts/Modern_Area_Charts/01 - Area_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Area Charts - Professional",
+              "file_name": "02 - Area_Charts_-_Professional.svg",
+              "path": "Area_Charts/Modern_Area_Charts/02 - Area_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Area Charts - Minimal",
+              "file_name": "03 - Area_Charts_-_Minimal.svg",
+              "path": "Area_Charts/Modern_Area_Charts/03 - Area_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Area Charts - Classic",
+              "file_name": "04 - Area_Charts_-_Classic.svg",
+              "path": "Area_Charts/Modern_Area_Charts/04 - Area_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Area Charts - Creative",
+              "file_name": "05 - Area_Charts_-_Creative.svg",
+              "path": "Area_Charts/Modern_Area_Charts/05 - Area_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Area Charts - Executive",
+              "file_name": "06 - Area_Charts_-_Executive.svg",
+              "path": "Area_Charts/Modern_Area_Charts/06 - Area_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Area Charts - Simple",
+              "file_name": "07 - Area_Charts_-_Simple.svg",
+              "path": "Area_Charts/Modern_Area_Charts/07 - Area_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Area Charts",
+          "slug": "Professional_Area_Charts",
+          "path": "Area_Charts/Professional_Area_Charts",
+          "category": "Area Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Area Charts - Detailed",
+              "file_name": "01 - Area_Charts_-_Detailed.svg",
+              "path": "Area_Charts/Professional_Area_Charts/01 - Area_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Area Charts - Elegant",
+              "file_name": "02 - Area_Charts_-_Elegant.svg",
+              "path": "Area_Charts/Professional_Area_Charts/02 - Area_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Area Charts - Compact",
+              "file_name": "03 - Area_Charts_-_Compact.svg",
+              "path": "Area_Charts/Professional_Area_Charts/03 - Area_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Area Charts - Bold",
+              "file_name": "04 - Area_Charts_-_Bold.svg",
+              "path": "Area_Charts/Professional_Area_Charts/04 - Area_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Area Charts - Clean",
+              "file_name": "05 - Area_Charts_-_Clean.svg",
+              "path": "Area_Charts/Professional_Area_Charts/05 - Area_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Area Charts - Formal",
+              "file_name": "06 - Area_Charts_-_Formal.svg",
+              "path": "Area_Charts/Professional_Area_Charts/06 - Area_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Area Charts - Friendly",
+              "file_name": "07 - Area_Charts_-_Friendly.svg",
+              "path": "Area_Charts/Professional_Area_Charts/07 - Area_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Area Charts",
+          "slug": "Classic_Area_Charts",
+          "path": "Area_Charts/Classic_Area_Charts",
+          "category": "Area Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Area Charts - Premium",
+              "file_name": "01 - Area_Charts_-_Premium.svg",
+              "path": "Area_Charts/Classic_Area_Charts/01 - Area_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Area Charts - Essential",
+              "file_name": "02 - Area_Charts_-_Essential.svg",
+              "path": "Area_Charts/Classic_Area_Charts/02 - Area_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Area Charts - Complete",
+              "file_name": "03 - Area_Charts_-_Complete.svg",
+              "path": "Area_Charts/Classic_Area_Charts/03 - Area_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Area Charts - Starter",
+              "file_name": "04 - Area_Charts_-_Starter.svg",
+              "path": "Area_Charts/Classic_Area_Charts/04 - Area_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Area Charts - Deluxe",
+              "file_name": "05 - Area_Charts_-_Deluxe.svg",
+              "path": "Area_Charts/Classic_Area_Charts/05 - Area_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Area Charts - Custom",
+              "file_name": "06 - Area_Charts_-_Custom.svg",
+              "path": "Area_Charts/Classic_Area_Charts/06 - Area_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Radar Charts",
+      "slug": "Radar_Charts",
+      "path": "Radar_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Radar Charts",
+          "slug": "Modern_Radar_Charts",
+          "path": "Radar_Charts/Modern_Radar_Charts",
+          "category": "Radar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Radar Charts - Modern",
+              "file_name": "01 - Radar_Charts_-_Modern.svg",
+              "path": "Radar_Charts/Modern_Radar_Charts/01 - Radar_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Radar Charts - Professional",
+              "file_name": "02 - Radar_Charts_-_Professional.svg",
+              "path": "Radar_Charts/Modern_Radar_Charts/02 - Radar_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Radar Charts - Minimal",
+              "file_name": "03 - Radar_Charts_-_Minimal.svg",
+              "path": "Radar_Charts/Modern_Radar_Charts/03 - Radar_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Radar Charts - Classic",
+              "file_name": "04 - Radar_Charts_-_Classic.svg",
+              "path": "Radar_Charts/Modern_Radar_Charts/04 - Radar_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Radar Charts - Creative",
+              "file_name": "05 - Radar_Charts_-_Creative.svg",
+              "path": "Radar_Charts/Modern_Radar_Charts/05 - Radar_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Radar Charts - Executive",
+              "file_name": "06 - Radar_Charts_-_Executive.svg",
+              "path": "Radar_Charts/Modern_Radar_Charts/06 - Radar_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Radar Charts - Simple",
+              "file_name": "07 - Radar_Charts_-_Simple.svg",
+              "path": "Radar_Charts/Modern_Radar_Charts/07 - Radar_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Radar Charts",
+          "slug": "Professional_Radar_Charts",
+          "path": "Radar_Charts/Professional_Radar_Charts",
+          "category": "Radar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Radar Charts - Detailed",
+              "file_name": "01 - Radar_Charts_-_Detailed.svg",
+              "path": "Radar_Charts/Professional_Radar_Charts/01 - Radar_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Radar Charts - Elegant",
+              "file_name": "02 - Radar_Charts_-_Elegant.svg",
+              "path": "Radar_Charts/Professional_Radar_Charts/02 - Radar_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Radar Charts - Compact",
+              "file_name": "03 - Radar_Charts_-_Compact.svg",
+              "path": "Radar_Charts/Professional_Radar_Charts/03 - Radar_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Radar Charts - Bold",
+              "file_name": "04 - Radar_Charts_-_Bold.svg",
+              "path": "Radar_Charts/Professional_Radar_Charts/04 - Radar_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Radar Charts - Clean",
+              "file_name": "05 - Radar_Charts_-_Clean.svg",
+              "path": "Radar_Charts/Professional_Radar_Charts/05 - Radar_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Radar Charts - Formal",
+              "file_name": "06 - Radar_Charts_-_Formal.svg",
+              "path": "Radar_Charts/Professional_Radar_Charts/06 - Radar_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Radar Charts - Friendly",
+              "file_name": "07 - Radar_Charts_-_Friendly.svg",
+              "path": "Radar_Charts/Professional_Radar_Charts/07 - Radar_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Radar Charts",
+          "slug": "Classic_Radar_Charts",
+          "path": "Radar_Charts/Classic_Radar_Charts",
+          "category": "Radar Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Radar Charts - Premium",
+              "file_name": "01 - Radar_Charts_-_Premium.svg",
+              "path": "Radar_Charts/Classic_Radar_Charts/01 - Radar_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Radar Charts - Essential",
+              "file_name": "02 - Radar_Charts_-_Essential.svg",
+              "path": "Radar_Charts/Classic_Radar_Charts/02 - Radar_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Radar Charts - Complete",
+              "file_name": "03 - Radar_Charts_-_Complete.svg",
+              "path": "Radar_Charts/Classic_Radar_Charts/03 - Radar_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Radar Charts - Starter",
+              "file_name": "04 - Radar_Charts_-_Starter.svg",
+              "path": "Radar_Charts/Classic_Radar_Charts/04 - Radar_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Radar Charts - Deluxe",
+              "file_name": "05 - Radar_Charts_-_Deluxe.svg",
+              "path": "Radar_Charts/Classic_Radar_Charts/05 - Radar_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Radar Charts - Custom",
+              "file_name": "06 - Radar_Charts_-_Custom.svg",
+              "path": "Radar_Charts/Classic_Radar_Charts/06 - Radar_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Scatter Charts",
+      "slug": "Scatter_Charts",
+      "path": "Scatter_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Scatter Charts",
+          "slug": "Modern_Scatter_Charts",
+          "path": "Scatter_Charts/Modern_Scatter_Charts",
+          "category": "Scatter Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Scatter Charts - Modern",
+              "file_name": "01 - Scatter_Charts_-_Modern.svg",
+              "path": "Scatter_Charts/Modern_Scatter_Charts/01 - Scatter_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Scatter Charts - Professional",
+              "file_name": "02 - Scatter_Charts_-_Professional.svg",
+              "path": "Scatter_Charts/Modern_Scatter_Charts/02 - Scatter_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Scatter Charts - Minimal",
+              "file_name": "03 - Scatter_Charts_-_Minimal.svg",
+              "path": "Scatter_Charts/Modern_Scatter_Charts/03 - Scatter_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Scatter Charts - Classic",
+              "file_name": "04 - Scatter_Charts_-_Classic.svg",
+              "path": "Scatter_Charts/Modern_Scatter_Charts/04 - Scatter_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Scatter Charts - Creative",
+              "file_name": "05 - Scatter_Charts_-_Creative.svg",
+              "path": "Scatter_Charts/Modern_Scatter_Charts/05 - Scatter_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Scatter Charts - Executive",
+              "file_name": "06 - Scatter_Charts_-_Executive.svg",
+              "path": "Scatter_Charts/Modern_Scatter_Charts/06 - Scatter_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Scatter Charts - Simple",
+              "file_name": "07 - Scatter_Charts_-_Simple.svg",
+              "path": "Scatter_Charts/Modern_Scatter_Charts/07 - Scatter_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Scatter Charts",
+          "slug": "Professional_Scatter_Charts",
+          "path": "Scatter_Charts/Professional_Scatter_Charts",
+          "category": "Scatter Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Scatter Charts - Detailed",
+              "file_name": "01 - Scatter_Charts_-_Detailed.svg",
+              "path": "Scatter_Charts/Professional_Scatter_Charts/01 - Scatter_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Scatter Charts - Elegant",
+              "file_name": "02 - Scatter_Charts_-_Elegant.svg",
+              "path": "Scatter_Charts/Professional_Scatter_Charts/02 - Scatter_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Scatter Charts - Compact",
+              "file_name": "03 - Scatter_Charts_-_Compact.svg",
+              "path": "Scatter_Charts/Professional_Scatter_Charts/03 - Scatter_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Scatter Charts - Bold",
+              "file_name": "04 - Scatter_Charts_-_Bold.svg",
+              "path": "Scatter_Charts/Professional_Scatter_Charts/04 - Scatter_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Scatter Charts - Clean",
+              "file_name": "05 - Scatter_Charts_-_Clean.svg",
+              "path": "Scatter_Charts/Professional_Scatter_Charts/05 - Scatter_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Scatter Charts - Formal",
+              "file_name": "06 - Scatter_Charts_-_Formal.svg",
+              "path": "Scatter_Charts/Professional_Scatter_Charts/06 - Scatter_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Scatter Charts - Friendly",
+              "file_name": "07 - Scatter_Charts_-_Friendly.svg",
+              "path": "Scatter_Charts/Professional_Scatter_Charts/07 - Scatter_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Scatter Charts",
+          "slug": "Classic_Scatter_Charts",
+          "path": "Scatter_Charts/Classic_Scatter_Charts",
+          "category": "Scatter Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Scatter Charts - Premium",
+              "file_name": "01 - Scatter_Charts_-_Premium.svg",
+              "path": "Scatter_Charts/Classic_Scatter_Charts/01 - Scatter_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Scatter Charts - Essential",
+              "file_name": "02 - Scatter_Charts_-_Essential.svg",
+              "path": "Scatter_Charts/Classic_Scatter_Charts/02 - Scatter_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Scatter Charts - Complete",
+              "file_name": "03 - Scatter_Charts_-_Complete.svg",
+              "path": "Scatter_Charts/Classic_Scatter_Charts/03 - Scatter_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Scatter Charts - Starter",
+              "file_name": "04 - Scatter_Charts_-_Starter.svg",
+              "path": "Scatter_Charts/Classic_Scatter_Charts/04 - Scatter_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Scatter Charts - Deluxe",
+              "file_name": "05 - Scatter_Charts_-_Deluxe.svg",
+              "path": "Scatter_Charts/Classic_Scatter_Charts/05 - Scatter_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Scatter Charts - Custom",
+              "file_name": "06 - Scatter_Charts_-_Custom.svg",
+              "path": "Scatter_Charts/Classic_Scatter_Charts/06 - Scatter_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Stacked Bar Charts",
+      "slug": "Stacked_Bar_Charts",
+      "path": "Stacked_Bar_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Stacked Bar Charts",
+          "slug": "Modern_Stacked_Bar_Charts",
+          "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts",
+          "category": "Stacked Bar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Stacked Bar Charts - Modern",
+              "file_name": "01 - Stacked_Bar_Charts_-_Modern.svg",
+              "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts/01 - Stacked_Bar_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Professional",
+              "file_name": "02 - Stacked_Bar_Charts_-_Professional.svg",
+              "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts/02 - Stacked_Bar_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Minimal",
+              "file_name": "03 - Stacked_Bar_Charts_-_Minimal.svg",
+              "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts/03 - Stacked_Bar_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Classic",
+              "file_name": "04 - Stacked_Bar_Charts_-_Classic.svg",
+              "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts/04 - Stacked_Bar_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Creative",
+              "file_name": "05 - Stacked_Bar_Charts_-_Creative.svg",
+              "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts/05 - Stacked_Bar_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Executive",
+              "file_name": "06 - Stacked_Bar_Charts_-_Executive.svg",
+              "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts/06 - Stacked_Bar_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Simple",
+              "file_name": "07 - Stacked_Bar_Charts_-_Simple.svg",
+              "path": "Stacked_Bar_Charts/Modern_Stacked_Bar_Charts/07 - Stacked_Bar_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Stacked Bar Charts",
+          "slug": "Professional_Stacked_Bar_Charts",
+          "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts",
+          "category": "Stacked Bar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Stacked Bar Charts - Detailed",
+              "file_name": "01 - Stacked_Bar_Charts_-_Detailed.svg",
+              "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts/01 - Stacked_Bar_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Elegant",
+              "file_name": "02 - Stacked_Bar_Charts_-_Elegant.svg",
+              "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts/02 - Stacked_Bar_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Compact",
+              "file_name": "03 - Stacked_Bar_Charts_-_Compact.svg",
+              "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts/03 - Stacked_Bar_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Bold",
+              "file_name": "04 - Stacked_Bar_Charts_-_Bold.svg",
+              "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts/04 - Stacked_Bar_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Clean",
+              "file_name": "05 - Stacked_Bar_Charts_-_Clean.svg",
+              "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts/05 - Stacked_Bar_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Formal",
+              "file_name": "06 - Stacked_Bar_Charts_-_Formal.svg",
+              "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts/06 - Stacked_Bar_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Friendly",
+              "file_name": "07 - Stacked_Bar_Charts_-_Friendly.svg",
+              "path": "Stacked_Bar_Charts/Professional_Stacked_Bar_Charts/07 - Stacked_Bar_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Stacked Bar Charts",
+          "slug": "Classic_Stacked_Bar_Charts",
+          "path": "Stacked_Bar_Charts/Classic_Stacked_Bar_Charts",
+          "category": "Stacked Bar Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Stacked Bar Charts - Premium",
+              "file_name": "01 - Stacked_Bar_Charts_-_Premium.svg",
+              "path": "Stacked_Bar_Charts/Classic_Stacked_Bar_Charts/01 - Stacked_Bar_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Essential",
+              "file_name": "02 - Stacked_Bar_Charts_-_Essential.svg",
+              "path": "Stacked_Bar_Charts/Classic_Stacked_Bar_Charts/02 - Stacked_Bar_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Complete",
+              "file_name": "03 - Stacked_Bar_Charts_-_Complete.svg",
+              "path": "Stacked_Bar_Charts/Classic_Stacked_Bar_Charts/03 - Stacked_Bar_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Starter",
+              "file_name": "04 - Stacked_Bar_Charts_-_Starter.svg",
+              "path": "Stacked_Bar_Charts/Classic_Stacked_Bar_Charts/04 - Stacked_Bar_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Deluxe",
+              "file_name": "05 - Stacked_Bar_Charts_-_Deluxe.svg",
+              "path": "Stacked_Bar_Charts/Classic_Stacked_Bar_Charts/05 - Stacked_Bar_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Stacked Bar Charts - Custom",
+              "file_name": "06 - Stacked_Bar_Charts_-_Custom.svg",
+              "path": "Stacked_Bar_Charts/Classic_Stacked_Bar_Charts/06 - Stacked_Bar_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Horizontal Bar Charts",
+      "slug": "Horizontal_Bar_Charts",
+      "path": "Horizontal_Bar_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Horizontal Bar Charts",
+          "slug": "Modern_Horizontal_Bar_Charts",
+          "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts",
+          "category": "Horizontal Bar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Horizontal Bar Charts - Modern",
+              "file_name": "01 - Horizontal_Bar_Charts_-_Modern.svg",
+              "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts/01 - Horizontal_Bar_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Professional",
+              "file_name": "02 - Horizontal_Bar_Charts_-_Professional.svg",
+              "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts/02 - Horizontal_Bar_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Minimal",
+              "file_name": "03 - Horizontal_Bar_Charts_-_Minimal.svg",
+              "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts/03 - Horizontal_Bar_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Classic",
+              "file_name": "04 - Horizontal_Bar_Charts_-_Classic.svg",
+              "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts/04 - Horizontal_Bar_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Creative",
+              "file_name": "05 - Horizontal_Bar_Charts_-_Creative.svg",
+              "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts/05 - Horizontal_Bar_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Executive",
+              "file_name": "06 - Horizontal_Bar_Charts_-_Executive.svg",
+              "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts/06 - Horizontal_Bar_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Simple",
+              "file_name": "07 - Horizontal_Bar_Charts_-_Simple.svg",
+              "path": "Horizontal_Bar_Charts/Modern_Horizontal_Bar_Charts/07 - Horizontal_Bar_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Horizontal Bar Charts",
+          "slug": "Professional_Horizontal_Bar_Charts",
+          "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts",
+          "category": "Horizontal Bar Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Horizontal Bar Charts - Detailed",
+              "file_name": "01 - Horizontal_Bar_Charts_-_Detailed.svg",
+              "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts/01 - Horizontal_Bar_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Elegant",
+              "file_name": "02 - Horizontal_Bar_Charts_-_Elegant.svg",
+              "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts/02 - Horizontal_Bar_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Compact",
+              "file_name": "03 - Horizontal_Bar_Charts_-_Compact.svg",
+              "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts/03 - Horizontal_Bar_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Bold",
+              "file_name": "04 - Horizontal_Bar_Charts_-_Bold.svg",
+              "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts/04 - Horizontal_Bar_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Clean",
+              "file_name": "05 - Horizontal_Bar_Charts_-_Clean.svg",
+              "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts/05 - Horizontal_Bar_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Formal",
+              "file_name": "06 - Horizontal_Bar_Charts_-_Formal.svg",
+              "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts/06 - Horizontal_Bar_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Friendly",
+              "file_name": "07 - Horizontal_Bar_Charts_-_Friendly.svg",
+              "path": "Horizontal_Bar_Charts/Professional_Horizontal_Bar_Charts/07 - Horizontal_Bar_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Horizontal Bar Charts",
+          "slug": "Classic_Horizontal_Bar_Charts",
+          "path": "Horizontal_Bar_Charts/Classic_Horizontal_Bar_Charts",
+          "category": "Horizontal Bar Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Horizontal Bar Charts - Premium",
+              "file_name": "01 - Horizontal_Bar_Charts_-_Premium.svg",
+              "path": "Horizontal_Bar_Charts/Classic_Horizontal_Bar_Charts/01 - Horizontal_Bar_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Essential",
+              "file_name": "02 - Horizontal_Bar_Charts_-_Essential.svg",
+              "path": "Horizontal_Bar_Charts/Classic_Horizontal_Bar_Charts/02 - Horizontal_Bar_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Complete",
+              "file_name": "03 - Horizontal_Bar_Charts_-_Complete.svg",
+              "path": "Horizontal_Bar_Charts/Classic_Horizontal_Bar_Charts/03 - Horizontal_Bar_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Starter",
+              "file_name": "04 - Horizontal_Bar_Charts_-_Starter.svg",
+              "path": "Horizontal_Bar_Charts/Classic_Horizontal_Bar_Charts/04 - Horizontal_Bar_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Deluxe",
+              "file_name": "05 - Horizontal_Bar_Charts_-_Deluxe.svg",
+              "path": "Horizontal_Bar_Charts/Classic_Horizontal_Bar_Charts/05 - Horizontal_Bar_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Horizontal Bar Charts - Custom",
+              "file_name": "06 - Horizontal_Bar_Charts_-_Custom.svg",
+              "path": "Horizontal_Bar_Charts/Classic_Horizontal_Bar_Charts/06 - Horizontal_Bar_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Sales Charts",
+      "slug": "Sales_Charts",
+      "path": "Sales_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Sales Charts",
+          "slug": "Modern_Sales_Charts",
+          "path": "Sales_Charts/Modern_Sales_Charts",
+          "category": "Sales Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Sales Charts - Modern",
+              "file_name": "01 - Sales_Charts_-_Modern.svg",
+              "path": "Sales_Charts/Modern_Sales_Charts/01 - Sales_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Sales Charts - Professional",
+              "file_name": "02 - Sales_Charts_-_Professional.svg",
+              "path": "Sales_Charts/Modern_Sales_Charts/02 - Sales_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Sales Charts - Minimal",
+              "file_name": "03 - Sales_Charts_-_Minimal.svg",
+              "path": "Sales_Charts/Modern_Sales_Charts/03 - Sales_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Sales Charts - Classic",
+              "file_name": "04 - Sales_Charts_-_Classic.svg",
+              "path": "Sales_Charts/Modern_Sales_Charts/04 - Sales_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Sales Charts - Creative",
+              "file_name": "05 - Sales_Charts_-_Creative.svg",
+              "path": "Sales_Charts/Modern_Sales_Charts/05 - Sales_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Sales Charts - Executive",
+              "file_name": "06 - Sales_Charts_-_Executive.svg",
+              "path": "Sales_Charts/Modern_Sales_Charts/06 - Sales_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Sales Charts - Simple",
+              "file_name": "07 - Sales_Charts_-_Simple.svg",
+              "path": "Sales_Charts/Modern_Sales_Charts/07 - Sales_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Sales Charts",
+          "slug": "Professional_Sales_Charts",
+          "path": "Sales_Charts/Professional_Sales_Charts",
+          "category": "Sales Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Sales Charts - Detailed",
+              "file_name": "01 - Sales_Charts_-_Detailed.svg",
+              "path": "Sales_Charts/Professional_Sales_Charts/01 - Sales_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Sales Charts - Elegant",
+              "file_name": "02 - Sales_Charts_-_Elegant.svg",
+              "path": "Sales_Charts/Professional_Sales_Charts/02 - Sales_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Sales Charts - Compact",
+              "file_name": "03 - Sales_Charts_-_Compact.svg",
+              "path": "Sales_Charts/Professional_Sales_Charts/03 - Sales_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Sales Charts - Bold",
+              "file_name": "04 - Sales_Charts_-_Bold.svg",
+              "path": "Sales_Charts/Professional_Sales_Charts/04 - Sales_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Sales Charts - Clean",
+              "file_name": "05 - Sales_Charts_-_Clean.svg",
+              "path": "Sales_Charts/Professional_Sales_Charts/05 - Sales_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Sales Charts - Formal",
+              "file_name": "06 - Sales_Charts_-_Formal.svg",
+              "path": "Sales_Charts/Professional_Sales_Charts/06 - Sales_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Sales Charts - Friendly",
+              "file_name": "07 - Sales_Charts_-_Friendly.svg",
+              "path": "Sales_Charts/Professional_Sales_Charts/07 - Sales_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Sales Charts",
+          "slug": "Classic_Sales_Charts",
+          "path": "Sales_Charts/Classic_Sales_Charts",
+          "category": "Sales Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Sales Charts - Premium",
+              "file_name": "01 - Sales_Charts_-_Premium.svg",
+              "path": "Sales_Charts/Classic_Sales_Charts/01 - Sales_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Sales Charts - Essential",
+              "file_name": "02 - Sales_Charts_-_Essential.svg",
+              "path": "Sales_Charts/Classic_Sales_Charts/02 - Sales_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Sales Charts - Complete",
+              "file_name": "03 - Sales_Charts_-_Complete.svg",
+              "path": "Sales_Charts/Classic_Sales_Charts/03 - Sales_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Sales Charts - Starter",
+              "file_name": "04 - Sales_Charts_-_Starter.svg",
+              "path": "Sales_Charts/Classic_Sales_Charts/04 - Sales_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Sales Charts - Deluxe",
+              "file_name": "05 - Sales_Charts_-_Deluxe.svg",
+              "path": "Sales_Charts/Classic_Sales_Charts/05 - Sales_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Sales Charts - Custom",
+              "file_name": "06 - Sales_Charts_-_Custom.svg",
+              "path": "Sales_Charts/Classic_Sales_Charts/06 - Sales_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Budget Charts",
+      "slug": "Budget_Charts",
+      "path": "Budget_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Budget Charts",
+          "slug": "Modern_Budget_Charts",
+          "path": "Budget_Charts/Modern_Budget_Charts",
+          "category": "Budget Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Budget Charts - Modern",
+              "file_name": "01 - Budget_Charts_-_Modern.svg",
+              "path": "Budget_Charts/Modern_Budget_Charts/01 - Budget_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Budget Charts - Professional",
+              "file_name": "02 - Budget_Charts_-_Professional.svg",
+              "path": "Budget_Charts/Modern_Budget_Charts/02 - Budget_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Budget Charts - Minimal",
+              "file_name": "03 - Budget_Charts_-_Minimal.svg",
+              "path": "Budget_Charts/Modern_Budget_Charts/03 - Budget_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Budget Charts - Classic",
+              "file_name": "04 - Budget_Charts_-_Classic.svg",
+              "path": "Budget_Charts/Modern_Budget_Charts/04 - Budget_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Budget Charts - Creative",
+              "file_name": "05 - Budget_Charts_-_Creative.svg",
+              "path": "Budget_Charts/Modern_Budget_Charts/05 - Budget_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Budget Charts - Executive",
+              "file_name": "06 - Budget_Charts_-_Executive.svg",
+              "path": "Budget_Charts/Modern_Budget_Charts/06 - Budget_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Budget Charts - Simple",
+              "file_name": "07 - Budget_Charts_-_Simple.svg",
+              "path": "Budget_Charts/Modern_Budget_Charts/07 - Budget_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Budget Charts",
+          "slug": "Professional_Budget_Charts",
+          "path": "Budget_Charts/Professional_Budget_Charts",
+          "category": "Budget Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Budget Charts - Detailed",
+              "file_name": "01 - Budget_Charts_-_Detailed.svg",
+              "path": "Budget_Charts/Professional_Budget_Charts/01 - Budget_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Budget Charts - Elegant",
+              "file_name": "02 - Budget_Charts_-_Elegant.svg",
+              "path": "Budget_Charts/Professional_Budget_Charts/02 - Budget_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Budget Charts - Compact",
+              "file_name": "03 - Budget_Charts_-_Compact.svg",
+              "path": "Budget_Charts/Professional_Budget_Charts/03 - Budget_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Budget Charts - Bold",
+              "file_name": "04 - Budget_Charts_-_Bold.svg",
+              "path": "Budget_Charts/Professional_Budget_Charts/04 - Budget_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Budget Charts - Clean",
+              "file_name": "05 - Budget_Charts_-_Clean.svg",
+              "path": "Budget_Charts/Professional_Budget_Charts/05 - Budget_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Budget Charts - Formal",
+              "file_name": "06 - Budget_Charts_-_Formal.svg",
+              "path": "Budget_Charts/Professional_Budget_Charts/06 - Budget_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Budget Charts - Friendly",
+              "file_name": "07 - Budget_Charts_-_Friendly.svg",
+              "path": "Budget_Charts/Professional_Budget_Charts/07 - Budget_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Budget Charts",
+          "slug": "Classic_Budget_Charts",
+          "path": "Budget_Charts/Classic_Budget_Charts",
+          "category": "Budget Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Budget Charts - Premium",
+              "file_name": "01 - Budget_Charts_-_Premium.svg",
+              "path": "Budget_Charts/Classic_Budget_Charts/01 - Budget_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Budget Charts - Essential",
+              "file_name": "02 - Budget_Charts_-_Essential.svg",
+              "path": "Budget_Charts/Classic_Budget_Charts/02 - Budget_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Budget Charts - Complete",
+              "file_name": "03 - Budget_Charts_-_Complete.svg",
+              "path": "Budget_Charts/Classic_Budget_Charts/03 - Budget_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Budget Charts - Starter",
+              "file_name": "04 - Budget_Charts_-_Starter.svg",
+              "path": "Budget_Charts/Classic_Budget_Charts/04 - Budget_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Budget Charts - Deluxe",
+              "file_name": "05 - Budget_Charts_-_Deluxe.svg",
+              "path": "Budget_Charts/Classic_Budget_Charts/05 - Budget_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Budget Charts - Custom",
+              "file_name": "06 - Budget_Charts_-_Custom.svg",
+              "path": "Budget_Charts/Classic_Budget_Charts/06 - Budget_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 19,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Project Progress Charts",
+      "slug": "Project_Progress_Charts",
+      "path": "Project_Progress_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Project Progress Charts",
+          "slug": "Modern_Project_Progress_Charts",
+          "path": "Project_Progress_Charts/Modern_Project_Progress_Charts",
+          "category": "Project Progress Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Project Progress Charts - Modern",
+              "file_name": "01 - Project_Progress_Charts_-_Modern.svg",
+              "path": "Project_Progress_Charts/Modern_Project_Progress_Charts/01 - Project_Progress_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Project Progress Charts - Professional",
+              "file_name": "02 - Project_Progress_Charts_-_Professional.svg",
+              "path": "Project_Progress_Charts/Modern_Project_Progress_Charts/02 - Project_Progress_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Project Progress Charts - Minimal",
+              "file_name": "03 - Project_Progress_Charts_-_Minimal.svg",
+              "path": "Project_Progress_Charts/Modern_Project_Progress_Charts/03 - Project_Progress_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Project Progress Charts - Classic",
+              "file_name": "04 - Project_Progress_Charts_-_Classic.svg",
+              "path": "Project_Progress_Charts/Modern_Project_Progress_Charts/04 - Project_Progress_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Project Progress Charts - Creative",
+              "file_name": "05 - Project_Progress_Charts_-_Creative.svg",
+              "path": "Project_Progress_Charts/Modern_Project_Progress_Charts/05 - Project_Progress_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Project Progress Charts - Executive",
+              "file_name": "06 - Project_Progress_Charts_-_Executive.svg",
+              "path": "Project_Progress_Charts/Modern_Project_Progress_Charts/06 - Project_Progress_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Project Progress Charts - Simple",
+              "file_name": "07 - Project_Progress_Charts_-_Simple.svg",
+              "path": "Project_Progress_Charts/Modern_Project_Progress_Charts/07 - Project_Progress_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Project Progress Charts",
+          "slug": "Professional_Project_Progress_Charts",
+          "path": "Project_Progress_Charts/Professional_Project_Progress_Charts",
+          "category": "Project Progress Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Project Progress Charts - Detailed",
+              "file_name": "01 - Project_Progress_Charts_-_Detailed.svg",
+              "path": "Project_Progress_Charts/Professional_Project_Progress_Charts/01 - Project_Progress_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Project Progress Charts - Elegant",
+              "file_name": "02 - Project_Progress_Charts_-_Elegant.svg",
+              "path": "Project_Progress_Charts/Professional_Project_Progress_Charts/02 - Project_Progress_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Project Progress Charts - Compact",
+              "file_name": "03 - Project_Progress_Charts_-_Compact.svg",
+              "path": "Project_Progress_Charts/Professional_Project_Progress_Charts/03 - Project_Progress_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Project Progress Charts - Bold",
+              "file_name": "04 - Project_Progress_Charts_-_Bold.svg",
+              "path": "Project_Progress_Charts/Professional_Project_Progress_Charts/04 - Project_Progress_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Project Progress Charts - Clean",
+              "file_name": "05 - Project_Progress_Charts_-_Clean.svg",
+              "path": "Project_Progress_Charts/Professional_Project_Progress_Charts/05 - Project_Progress_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Project Progress Charts - Formal",
+              "file_name": "06 - Project_Progress_Charts_-_Formal.svg",
+              "path": "Project_Progress_Charts/Professional_Project_Progress_Charts/06 - Project_Progress_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Project Progress Charts - Friendly",
+              "file_name": "07 - Project_Progress_Charts_-_Friendly.svg",
+              "path": "Project_Progress_Charts/Professional_Project_Progress_Charts/07 - Project_Progress_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Project Progress Charts",
+          "slug": "Classic_Project_Progress_Charts",
+          "path": "Project_Progress_Charts/Classic_Project_Progress_Charts",
+          "category": "Project Progress Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Project Progress Charts - Premium",
+              "file_name": "01 - Project_Progress_Charts_-_Premium.svg",
+              "path": "Project_Progress_Charts/Classic_Project_Progress_Charts/01 - Project_Progress_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Project Progress Charts - Essential",
+              "file_name": "02 - Project_Progress_Charts_-_Essential.svg",
+              "path": "Project_Progress_Charts/Classic_Project_Progress_Charts/02 - Project_Progress_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Project Progress Charts - Complete",
+              "file_name": "03 - Project_Progress_Charts_-_Complete.svg",
+              "path": "Project_Progress_Charts/Classic_Project_Progress_Charts/03 - Project_Progress_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Project Progress Charts - Starter",
+              "file_name": "04 - Project_Progress_Charts_-_Starter.svg",
+              "path": "Project_Progress_Charts/Classic_Project_Progress_Charts/04 - Project_Progress_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Project Progress Charts - Deluxe",
+              "file_name": "05 - Project_Progress_Charts_-_Deluxe.svg",
+              "path": "Project_Progress_Charts/Classic_Project_Progress_Charts/05 - Project_Progress_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Project Progress Charts - Custom",
+              "file_name": "06 - Project_Progress_Charts_-_Custom.svg",
+              "path": "Project_Progress_Charts/Classic_Project_Progress_Charts/06 - Project_Progress_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 19,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Survey Result Charts",
+      "slug": "Survey_Result_Charts",
+      "path": "Survey_Result_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Survey Result Charts",
+          "slug": "Modern_Survey_Result_Charts",
+          "path": "Survey_Result_Charts/Modern_Survey_Result_Charts",
+          "category": "Survey Result Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Survey Result Charts - Modern",
+              "file_name": "01 - Survey_Result_Charts_-_Modern.svg",
+              "path": "Survey_Result_Charts/Modern_Survey_Result_Charts/01 - Survey_Result_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Survey Result Charts - Professional",
+              "file_name": "02 - Survey_Result_Charts_-_Professional.svg",
+              "path": "Survey_Result_Charts/Modern_Survey_Result_Charts/02 - Survey_Result_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Survey Result Charts - Minimal",
+              "file_name": "03 - Survey_Result_Charts_-_Minimal.svg",
+              "path": "Survey_Result_Charts/Modern_Survey_Result_Charts/03 - Survey_Result_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Survey Result Charts - Classic",
+              "file_name": "04 - Survey_Result_Charts_-_Classic.svg",
+              "path": "Survey_Result_Charts/Modern_Survey_Result_Charts/04 - Survey_Result_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Survey Result Charts - Creative",
+              "file_name": "05 - Survey_Result_Charts_-_Creative.svg",
+              "path": "Survey_Result_Charts/Modern_Survey_Result_Charts/05 - Survey_Result_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Survey Result Charts - Executive",
+              "file_name": "06 - Survey_Result_Charts_-_Executive.svg",
+              "path": "Survey_Result_Charts/Modern_Survey_Result_Charts/06 - Survey_Result_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Survey Result Charts - Simple",
+              "file_name": "07 - Survey_Result_Charts_-_Simple.svg",
+              "path": "Survey_Result_Charts/Modern_Survey_Result_Charts/07 - Survey_Result_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Survey Result Charts",
+          "slug": "Professional_Survey_Result_Charts",
+          "path": "Survey_Result_Charts/Professional_Survey_Result_Charts",
+          "category": "Survey Result Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Survey Result Charts - Detailed",
+              "file_name": "01 - Survey_Result_Charts_-_Detailed.svg",
+              "path": "Survey_Result_Charts/Professional_Survey_Result_Charts/01 - Survey_Result_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Survey Result Charts - Elegant",
+              "file_name": "02 - Survey_Result_Charts_-_Elegant.svg",
+              "path": "Survey_Result_Charts/Professional_Survey_Result_Charts/02 - Survey_Result_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Survey Result Charts - Compact",
+              "file_name": "03 - Survey_Result_Charts_-_Compact.svg",
+              "path": "Survey_Result_Charts/Professional_Survey_Result_Charts/03 - Survey_Result_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Survey Result Charts - Bold",
+              "file_name": "04 - Survey_Result_Charts_-_Bold.svg",
+              "path": "Survey_Result_Charts/Professional_Survey_Result_Charts/04 - Survey_Result_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Survey Result Charts - Clean",
+              "file_name": "05 - Survey_Result_Charts_-_Clean.svg",
+              "path": "Survey_Result_Charts/Professional_Survey_Result_Charts/05 - Survey_Result_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Survey Result Charts - Formal",
+              "file_name": "06 - Survey_Result_Charts_-_Formal.svg",
+              "path": "Survey_Result_Charts/Professional_Survey_Result_Charts/06 - Survey_Result_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Survey Result Charts - Friendly",
+              "file_name": "07 - Survey_Result_Charts_-_Friendly.svg",
+              "path": "Survey_Result_Charts/Professional_Survey_Result_Charts/07 - Survey_Result_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Survey Result Charts",
+          "slug": "Classic_Survey_Result_Charts",
+          "path": "Survey_Result_Charts/Classic_Survey_Result_Charts",
+          "category": "Survey Result Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Survey Result Charts - Premium",
+              "file_name": "01 - Survey_Result_Charts_-_Premium.svg",
+              "path": "Survey_Result_Charts/Classic_Survey_Result_Charts/01 - Survey_Result_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Survey Result Charts - Essential",
+              "file_name": "02 - Survey_Result_Charts_-_Essential.svg",
+              "path": "Survey_Result_Charts/Classic_Survey_Result_Charts/02 - Survey_Result_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Survey Result Charts - Complete",
+              "file_name": "03 - Survey_Result_Charts_-_Complete.svg",
+              "path": "Survey_Result_Charts/Classic_Survey_Result_Charts/03 - Survey_Result_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Survey Result Charts - Starter",
+              "file_name": "04 - Survey_Result_Charts_-_Starter.svg",
+              "path": "Survey_Result_Charts/Classic_Survey_Result_Charts/04 - Survey_Result_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Survey Result Charts - Deluxe",
+              "file_name": "05 - Survey_Result_Charts_-_Deluxe.svg",
+              "path": "Survey_Result_Charts/Classic_Survey_Result_Charts/05 - Survey_Result_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Survey Result Charts - Custom",
+              "file_name": "06 - Survey_Result_Charts_-_Custom.svg",
+              "path": "Survey_Result_Charts/Classic_Survey_Result_Charts/06 - Survey_Result_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 20,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "KPI Charts",
+      "slug": "KPI_Charts",
+      "path": "KPI_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern KPI Charts",
+          "slug": "Modern_KPI_Charts",
+          "path": "KPI_Charts/Modern_KPI_Charts",
+          "category": "KPI Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "KPI Charts - Modern",
+              "file_name": "01 - KPI_Charts_-_Modern.svg",
+              "path": "KPI_Charts/Modern_KPI_Charts/01 - KPI_Charts_-_Modern.svg"
+            },
+            {
+              "title": "KPI Charts - Professional",
+              "file_name": "02 - KPI_Charts_-_Professional.svg",
+              "path": "KPI_Charts/Modern_KPI_Charts/02 - KPI_Charts_-_Professional.svg"
+            },
+            {
+              "title": "KPI Charts - Minimal",
+              "file_name": "03 - KPI_Charts_-_Minimal.svg",
+              "path": "KPI_Charts/Modern_KPI_Charts/03 - KPI_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "KPI Charts - Classic",
+              "file_name": "04 - KPI_Charts_-_Classic.svg",
+              "path": "KPI_Charts/Modern_KPI_Charts/04 - KPI_Charts_-_Classic.svg"
+            },
+            {
+              "title": "KPI Charts - Creative",
+              "file_name": "05 - KPI_Charts_-_Creative.svg",
+              "path": "KPI_Charts/Modern_KPI_Charts/05 - KPI_Charts_-_Creative.svg"
+            },
+            {
+              "title": "KPI Charts - Executive",
+              "file_name": "06 - KPI_Charts_-_Executive.svg",
+              "path": "KPI_Charts/Modern_KPI_Charts/06 - KPI_Charts_-_Executive.svg"
+            },
+            {
+              "title": "KPI Charts - Simple",
+              "file_name": "07 - KPI_Charts_-_Simple.svg",
+              "path": "KPI_Charts/Modern_KPI_Charts/07 - KPI_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional KPI Charts",
+          "slug": "Professional_KPI_Charts",
+          "path": "KPI_Charts/Professional_KPI_Charts",
+          "category": "KPI Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "KPI Charts - Detailed",
+              "file_name": "01 - KPI_Charts_-_Detailed.svg",
+              "path": "KPI_Charts/Professional_KPI_Charts/01 - KPI_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "KPI Charts - Elegant",
+              "file_name": "02 - KPI_Charts_-_Elegant.svg",
+              "path": "KPI_Charts/Professional_KPI_Charts/02 - KPI_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "KPI Charts - Compact",
+              "file_name": "03 - KPI_Charts_-_Compact.svg",
+              "path": "KPI_Charts/Professional_KPI_Charts/03 - KPI_Charts_-_Compact.svg"
+            },
+            {
+              "title": "KPI Charts - Bold",
+              "file_name": "04 - KPI_Charts_-_Bold.svg",
+              "path": "KPI_Charts/Professional_KPI_Charts/04 - KPI_Charts_-_Bold.svg"
+            },
+            {
+              "title": "KPI Charts - Clean",
+              "file_name": "05 - KPI_Charts_-_Clean.svg",
+              "path": "KPI_Charts/Professional_KPI_Charts/05 - KPI_Charts_-_Clean.svg"
+            },
+            {
+              "title": "KPI Charts - Formal",
+              "file_name": "06 - KPI_Charts_-_Formal.svg",
+              "path": "KPI_Charts/Professional_KPI_Charts/06 - KPI_Charts_-_Formal.svg"
+            },
+            {
+              "title": "KPI Charts - Friendly",
+              "file_name": "07 - KPI_Charts_-_Friendly.svg",
+              "path": "KPI_Charts/Professional_KPI_Charts/07 - KPI_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic KPI Charts",
+          "slug": "Classic_KPI_Charts",
+          "path": "KPI_Charts/Classic_KPI_Charts",
+          "category": "KPI Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "KPI Charts - Premium",
+              "file_name": "01 - KPI_Charts_-_Premium.svg",
+              "path": "KPI_Charts/Classic_KPI_Charts/01 - KPI_Charts_-_Premium.svg"
+            },
+            {
+              "title": "KPI Charts - Essential",
+              "file_name": "02 - KPI_Charts_-_Essential.svg",
+              "path": "KPI_Charts/Classic_KPI_Charts/02 - KPI_Charts_-_Essential.svg"
+            },
+            {
+              "title": "KPI Charts - Complete",
+              "file_name": "03 - KPI_Charts_-_Complete.svg",
+              "path": "KPI_Charts/Classic_KPI_Charts/03 - KPI_Charts_-_Complete.svg"
+            },
+            {
+              "title": "KPI Charts - Starter",
+              "file_name": "04 - KPI_Charts_-_Starter.svg",
+              "path": "KPI_Charts/Classic_KPI_Charts/04 - KPI_Charts_-_Starter.svg"
+            },
+            {
+              "title": "KPI Charts - Deluxe",
+              "file_name": "05 - KPI_Charts_-_Deluxe.svg",
+              "path": "KPI_Charts/Classic_KPI_Charts/05 - KPI_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "KPI Charts - Custom",
+              "file_name": "06 - KPI_Charts_-_Custom.svg",
+              "path": "KPI_Charts/Classic_KPI_Charts/06 - KPI_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 19,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    },
+    {
+      "name": "Growth Charts",
+      "slug": "Growth_Charts",
+      "path": "Growth_Charts",
+      "template_count": 20,
+      "subcategories": [
+        {
+          "name": "Modern Growth Charts",
+          "slug": "Modern_Growth_Charts",
+          "path": "Growth_Charts/Modern_Growth_Charts",
+          "category": "Growth Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Growth Charts - Modern",
+              "file_name": "01 - Growth_Charts_-_Modern.svg",
+              "path": "Growth_Charts/Modern_Growth_Charts/01 - Growth_Charts_-_Modern.svg"
+            },
+            {
+              "title": "Growth Charts - Professional",
+              "file_name": "02 - Growth_Charts_-_Professional.svg",
+              "path": "Growth_Charts/Modern_Growth_Charts/02 - Growth_Charts_-_Professional.svg"
+            },
+            {
+              "title": "Growth Charts - Minimal",
+              "file_name": "03 - Growth_Charts_-_Minimal.svg",
+              "path": "Growth_Charts/Modern_Growth_Charts/03 - Growth_Charts_-_Minimal.svg"
+            },
+            {
+              "title": "Growth Charts - Classic",
+              "file_name": "04 - Growth_Charts_-_Classic.svg",
+              "path": "Growth_Charts/Modern_Growth_Charts/04 - Growth_Charts_-_Classic.svg"
+            },
+            {
+              "title": "Growth Charts - Creative",
+              "file_name": "05 - Growth_Charts_-_Creative.svg",
+              "path": "Growth_Charts/Modern_Growth_Charts/05 - Growth_Charts_-_Creative.svg"
+            },
+            {
+              "title": "Growth Charts - Executive",
+              "file_name": "06 - Growth_Charts_-_Executive.svg",
+              "path": "Growth_Charts/Modern_Growth_Charts/06 - Growth_Charts_-_Executive.svg"
+            },
+            {
+              "title": "Growth Charts - Simple",
+              "file_name": "07 - Growth_Charts_-_Simple.svg",
+              "path": "Growth_Charts/Modern_Growth_Charts/07 - Growth_Charts_-_Simple.svg"
+            }
+          ]
+        },
+        {
+          "name": "Professional Growth Charts",
+          "slug": "Professional_Growth_Charts",
+          "path": "Growth_Charts/Professional_Growth_Charts",
+          "category": "Growth Charts",
+          "template_count": 7,
+          "templates": [
+            {
+              "title": "Growth Charts - Detailed",
+              "file_name": "01 - Growth_Charts_-_Detailed.svg",
+              "path": "Growth_Charts/Professional_Growth_Charts/01 - Growth_Charts_-_Detailed.svg"
+            },
+            {
+              "title": "Growth Charts - Elegant",
+              "file_name": "02 - Growth_Charts_-_Elegant.svg",
+              "path": "Growth_Charts/Professional_Growth_Charts/02 - Growth_Charts_-_Elegant.svg"
+            },
+            {
+              "title": "Growth Charts - Compact",
+              "file_name": "03 - Growth_Charts_-_Compact.svg",
+              "path": "Growth_Charts/Professional_Growth_Charts/03 - Growth_Charts_-_Compact.svg"
+            },
+            {
+              "title": "Growth Charts - Bold",
+              "file_name": "04 - Growth_Charts_-_Bold.svg",
+              "path": "Growth_Charts/Professional_Growth_Charts/04 - Growth_Charts_-_Bold.svg"
+            },
+            {
+              "title": "Growth Charts - Clean",
+              "file_name": "05 - Growth_Charts_-_Clean.svg",
+              "path": "Growth_Charts/Professional_Growth_Charts/05 - Growth_Charts_-_Clean.svg"
+            },
+            {
+              "title": "Growth Charts - Formal",
+              "file_name": "06 - Growth_Charts_-_Formal.svg",
+              "path": "Growth_Charts/Professional_Growth_Charts/06 - Growth_Charts_-_Formal.svg"
+            },
+            {
+              "title": "Growth Charts - Friendly",
+              "file_name": "07 - Growth_Charts_-_Friendly.svg",
+              "path": "Growth_Charts/Professional_Growth_Charts/07 - Growth_Charts_-_Friendly.svg"
+            }
+          ]
+        },
+        {
+          "name": "Classic Growth Charts",
+          "slug": "Classic_Growth_Charts",
+          "path": "Growth_Charts/Classic_Growth_Charts",
+          "category": "Growth Charts",
+          "template_count": 6,
+          "templates": [
+            {
+              "title": "Growth Charts - Premium",
+              "file_name": "01 - Growth_Charts_-_Premium.svg",
+              "path": "Growth_Charts/Classic_Growth_Charts/01 - Growth_Charts_-_Premium.svg"
+            },
+            {
+              "title": "Growth Charts - Essential",
+              "file_name": "02 - Growth_Charts_-_Essential.svg",
+              "path": "Growth_Charts/Classic_Growth_Charts/02 - Growth_Charts_-_Essential.svg"
+            },
+            {
+              "title": "Growth Charts - Complete",
+              "file_name": "03 - Growth_Charts_-_Complete.svg",
+              "path": "Growth_Charts/Classic_Growth_Charts/03 - Growth_Charts_-_Complete.svg"
+            },
+            {
+              "title": "Growth Charts - Starter",
+              "file_name": "04 - Growth_Charts_-_Starter.svg",
+              "path": "Growth_Charts/Classic_Growth_Charts/04 - Growth_Charts_-_Starter.svg"
+            },
+            {
+              "title": "Growth Charts - Deluxe",
+              "file_name": "05 - Growth_Charts_-_Deluxe.svg",
+              "path": "Growth_Charts/Classic_Growth_Charts/05 - Growth_Charts_-_Deluxe.svg"
+            },
+            {
+              "title": "Growth Charts - Custom",
+              "file_name": "06 - Growth_Charts_-_Custom.svg",
+              "path": "Growth_Charts/Classic_Growth_Charts/06 - Growth_Charts_-_Custom.svg"
+            }
+          ]
+        }
+      ],
+      "design_counts": {
+        "layouts": 20,
+        "styles": 19,
+        "fonts": 20,
+        "font_colors": 20
+      }
+    }
+  ],
+  "repository": "https://github.com/NemasisBrowser/NemasisDocsCharts",
+  "branch": "main",
+  "platform": "github"
+}

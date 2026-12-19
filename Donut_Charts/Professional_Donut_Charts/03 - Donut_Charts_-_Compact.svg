@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Donut Charts - Compact</title>
+<desc>donut chart for Donut Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#F1EDEA'/>
+<rect x='0' y='0' width='14' height='104' fill='#765A42'/>
+<text x='52' y='66' font-family='Gill Sans MT Condensed' font-size='32' font-weight='bold' fill='#36281C'>Donut Charts - Compact</text>
+<text x='1150' y='66' text-anchor='end' font-family='Gill Sans MT Condensed' font-size='16' fill='#494D8D'>Donut chart</text>
+<path d='M 420.0 195.0 A 235.0 235.0 0 0 1 653.8 453.3 L 549.4 442.9 A 130.0 130.0 0 0 0 420.0 300.0 Z' fill='#765A42' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 653.8 453.3 A 235.0 235.0 0 0 1 502.3 650.1 L 465.5 551.8 A 130.0 130.0 0 0 0 549.4 442.9 Z' fill='#B59C69' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 502.3 650.1 A 235.0 235.0 0 0 1 218.1 550.2 L 308.3 496.5 A 130.0 130.0 0 0 0 465.5 551.8 Z' fill='#36281C' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 218.1 550.2 A 235.0 235.0 0 0 1 198.3 352.1 L 297.4 386.9 A 130.0 130.0 0 0 0 308.3 496.5 Z' fill='#B3A497' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 198.3 352.1 A 235.0 235.0 0 0 1 420.0 195.0 L 420.0 300.0 A 130.0 130.0 0 0 0 297.4 386.9 Z' fill='#88734E' stroke='#FFFFFF' stroke-width='4'/>
+<text x='420.0' y='418.0' text-anchor='middle' font-family='Gill Sans MT Condensed' font-size='32' font-weight='bold' fill='#36281C'>158</text>
+<text x='420.0' y='458.0' text-anchor='middle' font-family='Gill Sans MT Condensed' font-size='16' fill='#494D8D'>Total</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#765A42'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' fill='#494D8D'>North</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' font-weight='bold' fill='#36281C'>27%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#B59C69'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' fill='#494D8D'>South</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' font-weight='bold' fill='#36281C'>18%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#36281C'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' fill='#494D8D'>East</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' font-weight='bold' fill='#36281C'>22%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#B3A497'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' fill='#494D8D'>West</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' font-weight='bold' fill='#36281C'>14%</text>
+<rect x='780.0' y='460.0' width='26' height='26' rx='6' fill='#88734E'/>
+<text x='820.0' y='474.0' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' fill='#494D8D'>Central</text>
+<text x='1130' y='474.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT Condensed' font-size='19' font-weight='bold' fill='#36281C'>20%</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Donut Charts - Executive</title>
+<desc>donut chart for Donut Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E1F4F9'/>
+<rect x='0' y='0' width='14' height='104' fill='#1292A5'/>
+<text x='52' y='66' font-family='Copperplate Gothic Bold' font-size='32' font-weight='bold' fill='#07424B'>Donut Charts - Executive</text>
+<text x='1150' y='66' text-anchor='end' font-family='Copperplate Gothic Bold' font-size='16' fill='#155131'>Donut chart</text>
+<path d='M 420.0 195.0 A 235.0 235.0 0 0 1 653.8 453.3 L 549.4 442.9 A 130.0 130.0 0 0 0 420.0 300.0 Z' fill='#1292A5' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 653.8 453.3 A 235.0 235.0 0 0 1 502.3 650.1 L 465.5 551.8 A 130.0 130.0 0 0 0 549.4 442.9 Z' fill='#97A2F7' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 502.3 650.1 A 235.0 235.0 0 0 1 218.1 550.2 L 308.3 496.5 A 130.0 130.0 0 0 0 465.5 551.8 Z' fill='#07424B' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 218.1 550.2 A 235.0 235.0 0 0 1 198.3 352.1 L 297.4 386.9 A 130.0 130.0 0 0 0 308.3 496.5 Z' fill='#7CC3CD' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 198.3 352.1 A 235.0 235.0 0 0 1 420.0 195.0 L 420.0 300.0 A 130.0 130.0 0 0 0 297.4 386.9 Z' fill='#6480BA' stroke='#FFFFFF' stroke-width='4'/>
+<text x='420.0' y='418.0' text-anchor='middle' font-family='Copperplate Gothic Bold' font-size='32' font-weight='bold' fill='#07424B'>158</text>
+<text x='420.0' y='458.0' text-anchor='middle' font-family='Copperplate Gothic Bold' font-size='16' fill='#155131'>Total</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#1292A5'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' fill='#155131'>North</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' font-weight='bold' fill='#07424B'>27%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#97A2F7'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' fill='#155131'>South</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' font-weight='bold' fill='#07424B'>18%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#07424B'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' fill='#155131'>East</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' font-weight='bold' fill='#07424B'>22%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#7CC3CD'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' fill='#155131'>West</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' font-weight='bold' fill='#07424B'>14%</text>
+<rect x='780.0' y='460.0' width='26' height='26' rx='6' fill='#6480BA'/>
+<text x='820.0' y='474.0' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' fill='#155131'>Central</text>
+<text x='1130' y='474.0' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Bold' font-size='19' font-weight='bold' fill='#07424B'>20%</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>KPI Charts - Elegant</title>
+<desc>hbar chart for KPI Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EAEBF1'/>
+<rect x='0' y='0' width='14' height='104' fill='#323848'/>
+<text x='52' y='66' font-family='Lucida Bright' font-size='32' font-weight='bold' fill='#1D222F'>KPI Charts - Elegant</text>
+<text x='1150' y='66' text-anchor='end' font-family='Lucida Bright' font-size='16' fill='#512D15'>Hbar chart</text>
+<text x='220' y='237.2' text-anchor='end' dominant-baseline='middle' font-family='Lucida Bright' font-size='17' fill='#512D15'>Q1</text>
+<rect x='240' y='213.2' width='463.3' height='48.0' rx='8' fill='#323848'/>
+<text x='715.3' y='237.2' dominant-baseline='middle' font-family='Lucida Bright' font-size='16' font-weight='bold' fill='#1D222F'>32</text>
+<text x='220' y='363.8' text-anchor='end' dominant-baseline='middle' font-family='Lucida Bright' font-size='17' fill='#512D15'>Q2</text>
+<rect x='240' y='339.8' width='593.6' height='48.0' rx='8' fill='#BCB9D5'/>
+<text x='845.6' y='363.8' dominant-baseline='middle' font-family='Lucida Bright' font-size='16' font-weight='bold' fill='#1D222F'>41</text>
+<text x='220' y='490.2' text-anchor='end' dominant-baseline='middle' font-family='Lucida Bright' font-size='17' fill='#512D15'>Q3</text>
+<rect x='240' y='466.2' width='550.2' height='48.0' rx='8' fill='#1D222F'/>
+<text x='802.2' y='490.2' dominant-baseline='middle' font-family='Lucida Bright' font-size='16' font-weight='bold' fill='#1D222F'>38</text>
+<text x='220' y='616.8' text-anchor='end' dominant-baseline='middle' font-family='Lucida Bright' font-size='17' fill='#512D15'>Q4</text>
+<rect x='240' y='592.8' width='781.8' height='48.0' rx='8' fill='#8E919A'/>
+<text x='1033.8' y='616.8' dominant-baseline='middle' font-family='Lucida Bright' font-size='16' font-weight='bold' fill='#1D222F'>54</text>
+<line x1='240' y1='174.0' x2='240' y2='680.0' stroke='#1D222F' stroke-width='3'/>
+</svg>

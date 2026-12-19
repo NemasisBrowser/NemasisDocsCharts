@@ -1,0 +1,25 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Project Progress Charts - Detailed</title>
+<desc>hbar chart for Project Progress Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EFF1EA'/>
+<rect x='0' y='0' width='14' height='104' fill='#707A48'/>
+<text x='52' y='66' font-family='Harrington' font-size='32' font-weight='bold' fill='#363C20'>Project Progress Charts - Detailed</text>
+<text x='1150' y='66' text-anchor='end' font-family='Harrington' font-size='16' fill='#841F66'>Hbar chart</text>
+<text x='220' y='224.6' text-anchor='end' dominant-baseline='middle' font-family='Harrington' font-size='17' fill='#841F66'>North</text>
+<rect x='240' y='200.6' width='781.8' height='48.0' rx='8' fill='#707A48'/>
+<text x='1033.8' y='224.6' dominant-baseline='middle' font-family='Harrington' font-size='16' font-weight='bold' fill='#363C20'>42</text>
+<text x='220' y='325.8' text-anchor='end' dominant-baseline='middle' font-family='Harrington' font-size='17' fill='#841F66'>South</text>
+<rect x='240' y='301.8' width='521.2' height='48.0' rx='8' fill='#96B36B'/>
+<text x='773.2' y='325.8' dominant-baseline='middle' font-family='Harrington' font-size='16' font-weight='bold' fill='#363C20'>28</text>
+<text x='220' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Harrington' font-size='17' fill='#841F66'>East</text>
+<rect x='240' y='403.0' width='651.5' height='48.0' rx='8' fill='#363C20'/>
+<text x='903.5' y='427.0' dominant-baseline='middle' font-family='Harrington' font-size='16' font-weight='bold' fill='#363C20'>35</text>
+<text x='220' y='528.2' text-anchor='end' dominant-baseline='middle' font-family='Harrington' font-size='17' fill='#841F66'>West</text>
+<rect x='240' y='504.2' width='409.5' height='48.0' rx='8' fill='#B0B59A'/>
+<text x='661.5' y='528.2' dominant-baseline='middle' font-family='Harrington' font-size='16' font-weight='bold' fill='#363C20'>22</text>
+<text x='220' y='629.4' text-anchor='end' dominant-baseline='middle' font-family='Harrington' font-size='17' fill='#841F66'>Central</text>
+<rect x='240' y='605.4' width='577.1' height='48.0' rx='8' fill='#748950'/>
+<text x='829.1' y='629.4' dominant-baseline='middle' font-family='Harrington' font-size='16' font-weight='bold' fill='#363C20'>31</text>
+<line x1='240' y1='174.0' x2='240' y2='680.0' stroke='#363C20' stroke-width='3'/>
+</svg>

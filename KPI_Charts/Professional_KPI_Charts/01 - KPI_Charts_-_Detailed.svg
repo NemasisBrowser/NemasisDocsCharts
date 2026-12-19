@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>KPI Charts - Detailed</title>
+<desc>scatter chart for KPI Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EAECF1'/>
+<rect x='0' y='0' width='14' height='104' fill='#4F5E72'/>
+<text x='52' y='66' font-family='Javanese Text' font-size='32' font-weight='bold' fill='#232C39'>KPI Charts - Detailed</text>
+<text x='1150' y='66' text-anchor='end' font-family='Javanese Text' font-size='16' fill='#84221F'>Scatter chart</text>
+<line x1='130.0' y1='174.0' x2='1110.0' y2='174.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='174.0' text-anchor='end' dominant-baseline='middle' font-family='Javanese Text' font-size='13' fill='#6B7280'>62.1</text>
+<line x1='130.0' y1='300.5' x2='1110.0' y2='300.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='300.5' text-anchor='end' dominant-baseline='middle' font-family='Javanese Text' font-size='13' fill='#6B7280'>46.6</text>
+<line x1='130.0' y1='427.0' x2='1110.0' y2='427.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Javanese Text' font-size='13' fill='#6B7280'>31.0</text>
+<line x1='130.0' y1='553.5' x2='1110.0' y2='553.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='553.5' text-anchor='end' dominant-baseline='middle' font-family='Javanese Text' font-size='13' fill='#6B7280'>15.5</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='680.0' text-anchor='end' dominant-baseline='middle' font-family='Javanese Text' font-size='13' fill='#6B7280'>0</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#232C39' stroke-width='3'/>
+<line x1='252.5' y1='419.3' x2='252.5' y2='680.0' stroke='#4F5E72' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='252.5' cy='419.3' r='17' fill='#4F5E72' stroke='#232C39' stroke-width='2'/>
+<text x='252.5' y='387.3' text-anchor='middle' font-family='Javanese Text' font-size='16' font-weight='bold' fill='#232C39'>32</text>
+<text x='252.5' y='712.0' text-anchor='middle' font-family='Javanese Text' font-size='16' fill='#84221F'>Q1</text>
+<line x1='497.5' y1='345.9' x2='497.5' y2='680.0' stroke='#739DAB' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='497.5' cy='345.9' r='17' fill='#739DAB' stroke='#232C39' stroke-width='2'/>
+<text x='497.5' y='313.9' text-anchor='middle' font-family='Javanese Text' font-size='16' font-weight='bold' fill='#232C39'>41</text>
+<text x='497.5' y='712.0' text-anchor='middle' font-family='Javanese Text' font-size='16' fill='#84221F'>Q2</text>
+<line x1='742.5' y1='370.4' x2='742.5' y2='680.0' stroke='#232C39' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='742.5' cy='370.4' r='17' fill='#232C39' stroke='#232C39' stroke-width='2'/>
+<text x='742.5' y='338.4' text-anchor='middle' font-family='Javanese Text' font-size='16' font-weight='bold' fill='#232C39'>38</text>
+<text x='742.5' y='712.0' text-anchor='middle' font-family='Javanese Text' font-size='16' fill='#84221F'>Q3</text>
+<line x1='987.5' y1='240.0' x2='987.5' y2='680.0' stroke='#9EA6B1' stroke-width='3' stroke-dasharray='5 6' opacity='0.6'/>
+<circle cx='987.5' cy='240.0' r='17' fill='#9EA6B1' stroke='#232C39' stroke-width='2'/>
+<text x='987.5' y='208.0' text-anchor='middle' font-family='Javanese Text' font-size='16' font-weight='bold' fill='#232C39'>54</text>
+<text x='987.5' y='712.0' text-anchor='middle' font-family='Javanese Text' font-size='16' fill='#84221F'>Q4</text>
+<line x1='130.0' y1='174.0' x2='130.0' y2='680.0' stroke='#232C39' stroke-width='3'/>
+</svg>

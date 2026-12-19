@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>KPI Charts - Friendly</title>
+<desc>hbar chart for KPI Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E4F7EF'/>
+<rect x='0' y='0' width='14' height='104' fill='#188150'/>
+<text x='52' y='66' font-family='Niagara Solid' font-size='32' font-weight='bold' fill='#0B4228'>KPI Charts - Friendly</text>
+<text x='1150' y='66' text-anchor='end' font-family='Niagara Solid' font-size='16' fill='#8D8049'>Hbar chart</text>
+<text x='220' y='237.2' text-anchor='end' dominant-baseline='middle' font-family='Niagara Solid' font-size='17' fill='#8D8049'>Q1</text>
+<rect x='240' y='213.2' width='463.3' height='48.0' rx='8' fill='#188150'/>
+<text x='715.3' y='237.2' dominant-baseline='middle' font-family='Niagara Solid' font-size='16' font-weight='bold' fill='#0B4228'>32</text>
+<text x='220' y='363.8' text-anchor='end' dominant-baseline='middle' font-family='Niagara Solid' font-size='17' fill='#8D8049'>Q2</text>
+<rect x='240' y='339.8' width='593.6' height='48.0' rx='8' fill='#9DF0E8'/>
+<text x='845.6' y='363.8' dominant-baseline='middle' font-family='Niagara Solid' font-size='16' font-weight='bold' fill='#0B4228'>41</text>
+<text x='220' y='490.2' text-anchor='end' dominant-baseline='middle' font-family='Niagara Solid' font-size='17' fill='#8D8049'>Q3</text>
+<rect x='240' y='466.2' width='550.2' height='48.0' rx='8' fill='#0B4228'/>
+<text x='802.2' y='490.2' dominant-baseline='middle' font-family='Niagara Solid' font-size='16' font-weight='bold' fill='#0B4228'>38</text>
+<text x='220' y='616.8' text-anchor='end' dominant-baseline='middle' font-family='Niagara Solid' font-size='17' fill='#8D8049'>Q4</text>
+<rect x='240' y='592.8' width='781.8' height='48.0' rx='8' fill='#7FB99E'/>
+<text x='1033.8' y='616.8' dominant-baseline='middle' font-family='Niagara Solid' font-size='16' font-weight='bold' fill='#0B4228'>54</text>
+<line x1='240' y1='174.0' x2='240' y2='680.0' stroke='#0B4228' stroke-width='3'/>
+</svg>

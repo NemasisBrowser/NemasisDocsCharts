@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Growth Charts - Minimal</title>
+<desc>donut chart for Growth Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EEE2F8'/>
+<rect x='0' y='0' width='14' height='104' fill='#8431E3'/>
+<text x='52' y='66' font-family='Eras Medium ITC' font-size='32' font-weight='bold' fill='#440E81'>Growth Charts - Minimal</text>
+<text x='1150' y='66' text-anchor='end' font-family='Eras Medium ITC' font-size='16' fill='#154751'>Donut chart</text>
+<path d='M 420.0 195.0 A 235.0 235.0 0 0 1 640.6 348.9 L 542.0 385.1 A 130.0 130.0 0 0 0 420.0 300.0 Z' fill='#8431E3' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 640.6 348.9 A 235.0 235.0 0 0 1 503.2 649.8 L 466.0 551.6 A 130.0 130.0 0 0 0 542.0 385.1 Z' fill='#D099F5' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 503.2 649.8 A 235.0 235.0 0 0 1 212.2 539.7 L 305.0 490.7 A 130.0 130.0 0 0 0 466.0 551.6 Z' fill='#440E81' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 212.2 539.7 A 235.0 235.0 0 0 1 420.0 195.0 L 420.0 300.0 A 130.0 130.0 0 0 0 305.0 490.7 Z' fill='#BB8DEF' stroke='#FFFFFF' stroke-width='4'/>
+<text x='420.0' y='418.0' text-anchor='middle' font-family='Eras Medium ITC' font-size='32' font-weight='bold' fill='#440E81'>165</text>
+<text x='420.0' y='458.0' text-anchor='middle' font-family='Eras Medium ITC' font-size='16' fill='#154751'>Total</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#8431E3'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' fill='#154751'>Q1</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' font-weight='bold' fill='#440E81'>19%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#D099F5'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' fill='#154751'>Q2</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' font-weight='bold' fill='#440E81'>25%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#440E81'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' fill='#154751'>Q3</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' font-weight='bold' fill='#440E81'>23%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#BB8DEF'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' fill='#154751'>Q4</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Eras Medium ITC' font-size='19' font-weight='bold' fill='#440E81'>33%</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Budget Charts - Compact</title>
+<desc>hbar chart for Budget Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EAEEF1'/>
+<rect x='0' y='0' width='14' height='104' fill='#546C78'/>
+<text x='52' y='66' font-family='Leelawadee' font-size='32' font-weight='bold' fill='#27373F'>Budget Charts - Compact</text>
+<text x='1150' y='66' text-anchor='end' font-family='Leelawadee' font-size='16' fill='#8D4957'>Hbar chart</text>
+<text x='220' y='224.6' text-anchor='end' dominant-baseline='middle' font-family='Leelawadee' font-size='17' fill='#8D4957'>Salaries</text>
+<rect x='240' y='200.6' width='781.8' height='48.0' rx='8' fill='#546C78'/>
+<text x='1033.8' y='224.6' dominant-baseline='middle' font-family='Leelawadee' font-size='16' font-weight='bold' fill='#27373F'>48</text>
+<text x='220' y='325.8' text-anchor='end' dominant-baseline='middle' font-family='Leelawadee' font-size='17' fill='#8D4957'>Marketing</text>
+<rect x='240' y='301.8' width='293.2' height='48.0' rx='8' fill='#73ABAB'/>
+<text x='545.2' y='325.8' dominant-baseline='middle' font-family='Leelawadee' font-size='16' font-weight='bold' fill='#27373F'>18</text>
+<text x='220' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Leelawadee' font-size='17' fill='#8D4957'>Operations</text>
+<rect x='240' y='403.0' width='244.3' height='48.0' rx='8' fill='#27373F'/>
+<text x='496.3' y='427.0' dominant-baseline='middle' font-family='Leelawadee' font-size='16' font-weight='bold' fill='#27373F'>15</text>
+<text x='220' y='528.2' text-anchor='end' dominant-baseline='middle' font-family='Leelawadee' font-size='17' fill='#8D4957'>Tools</text>
+<rect x='240' y='504.2' width='179.2' height='48.0' rx='8' fill='#A0AEB4'/>
+<text x='431.2' y='528.2' dominant-baseline='middle' font-family='Leelawadee' font-size='16' font-weight='bold' fill='#27373F'>11</text>
+<text x='220' y='629.4' text-anchor='end' dominant-baseline='middle' font-family='Leelawadee' font-size='17' fill='#8D4957'>Other</text>
+<rect x='240' y='605.4' width='130.3' height='48.0' rx='8' fill='#588285'/>
+<text x='382.3' y='629.4' dominant-baseline='middle' font-family='Leelawadee' font-size='16' font-weight='bold' fill='#27373F'>8</text>
+<line x1='240' y1='174.0' x2='240' y2='680.0' stroke='#27373F' stroke-width='3'/>
+</svg>

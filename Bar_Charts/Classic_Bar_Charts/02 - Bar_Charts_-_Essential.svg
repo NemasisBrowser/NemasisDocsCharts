@@ -1,0 +1,35 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Bar Charts - Essential</title>
+<desc>bar chart for Bar Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#CCFBF1'/>
+<rect x='0' y='0' width='14' height='104' fill='#0D9488'/>
+<text x='52' y='66' font-family='MS Outlook' font-size='32' font-weight='bold' fill='#134E4A'>Bar Charts - Essential</text>
+<text x='1150' y='66' text-anchor='end' font-family='MS Outlook' font-size='16' fill='#0F172A'>Bar chart</text>
+<line x1='130.0' y1='174.0' x2='1110.0' y2='174.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='174.0' text-anchor='end' dominant-baseline='middle' font-family='MS Outlook' font-size='13' fill='#6B7280'>48.3</text>
+<line x1='130.0' y1='300.5' x2='1110.0' y2='300.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='300.5' text-anchor='end' dominant-baseline='middle' font-family='MS Outlook' font-size='13' fill='#6B7280'>36.2</text>
+<line x1='130.0' y1='427.0' x2='1110.0' y2='427.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='MS Outlook' font-size='13' fill='#6B7280'>24.1</text>
+<line x1='130.0' y1='553.5' x2='1110.0' y2='553.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='553.5' text-anchor='end' dominant-baseline='middle' font-family='MS Outlook' font-size='13' fill='#6B7280'>12.1</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='680.0' text-anchor='end' dominant-baseline='middle' font-family='MS Outlook' font-size='13' fill='#6B7280'>0</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#134E4A' stroke-width='3'/>
+<rect x='180.0' y='240.0' width='96.0' height='440.0' rx='8' fill='#0D9488'/>
+<text x='228.0' y='228.0' text-anchor='middle' font-family='MS Outlook' font-size='16' font-weight='bold' fill='#134E4A'>42</text>
+<text x='228.0' y='712.0' text-anchor='middle' font-family='MS Outlook' font-size='16' fill='#0F172A'>North</text>
+<rect x='376.0' y='386.7' width='96.0' height='293.3' rx='8' fill='#2DD4BF'/>
+<text x='424.0' y='374.7' text-anchor='middle' font-family='MS Outlook' font-size='16' font-weight='bold' fill='#134E4A'>28</text>
+<text x='424.0' y='712.0' text-anchor='middle' font-family='MS Outlook' font-size='16' fill='#0F172A'>South</text>
+<rect x='572.0' y='313.3' width='96.0' height='366.7' rx='8' fill='#134E4A'/>
+<text x='620.0' y='301.3' text-anchor='middle' font-family='MS Outlook' font-size='16' font-weight='bold' fill='#134E4A'>35</text>
+<text x='620.0' y='712.0' text-anchor='middle' font-family='MS Outlook' font-size='16' fill='#0F172A'>East</text>
+<rect x='768.0' y='449.5' width='96.0' height='230.5' rx='8' fill='#79C4BD'/>
+<text x='816.0' y='437.5' text-anchor='middle' font-family='MS Outlook' font-size='16' font-weight='bold' fill='#134E4A'>22</text>
+<text x='816.0' y='712.0' text-anchor='middle' font-family='MS Outlook' font-size='16' fill='#0F172A'>West</text>
+<rect x='964.0' y='355.2' width='96.0' height='324.8' rx='8' fill='#23A596'/>
+<text x='1012.0' y='343.2' text-anchor='middle' font-family='MS Outlook' font-size='16' font-weight='bold' fill='#134E4A'>31</text>
+<text x='1012.0' y='712.0' text-anchor='middle' font-family='MS Outlook' font-size='16' fill='#0F172A'>Central</text>
+</svg>

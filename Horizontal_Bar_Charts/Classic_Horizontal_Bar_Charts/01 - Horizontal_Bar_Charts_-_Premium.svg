@@ -1,0 +1,25 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Horizontal Bar Charts - Premium</title>
+<desc>hbar chart for Horizontal Bar Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#F7F1E3'/>
+<rect x='0' y='0' width='14' height='104' fill='#D99726'/>
+<text x='52' y='66' font-family='Microsoft Yi Baiti' font-size='32' font-weight='bold' fill='#7C5513'>Horizontal Bar Charts - Premium</text>
+<text x='1150' y='66' text-anchor='end' font-family='Microsoft Yi Baiti' font-size='16' fill='#84621F'>Hbar chart</text>
+<text x='220' y='224.6' text-anchor='end' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='17' fill='#84621F'>North</text>
+<rect x='240' y='200.6' width='781.8' height='48.0' rx='8' fill='#D99726'/>
+<text x='1033.8' y='224.6' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='16' font-weight='bold' fill='#7C5513'>42</text>
+<text x='220' y='325.8' text-anchor='end' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='17' fill='#84621F'>South</text>
+<rect x='240' y='301.8' width='521.2' height='48.0' rx='8' fill='#E8CF54'/>
+<text x='773.2' y='325.8' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='16' font-weight='bold' fill='#7C5513'>28</text>
+<text x='220' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='17' fill='#84621F'>East</text>
+<rect x='240' y='403.0' width='651.5' height='48.0' rx='8' fill='#7C5513'/>
+<text x='903.5' y='427.0' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='16' font-weight='bold' fill='#7C5513'>35</text>
+<text x='220' y='528.2' text-anchor='end' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='17' fill='#84621F'>West</text>
+<rect x='240' y='504.2' width='409.5' height='48.0' rx='8' fill='#EAC587'/>
+<text x='661.5' y='528.2' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='16' font-weight='bold' fill='#7C5513'>22</text>
+<text x='220' y='629.4' text-anchor='end' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='17' fill='#84621F'>Central</text>
+<rect x='240' y='605.4' width='577.1' height='48.0' rx='8' fill='#C2A43D'/>
+<text x='829.1' y='629.4' dominant-baseline='middle' font-family='Microsoft Yi Baiti' font-size='16' font-weight='bold' fill='#7C5513'>31</text>
+<line x1='240' y1='174.0' x2='240' y2='680.0' stroke='#7C5513' stroke-width='3'/>
+</svg>

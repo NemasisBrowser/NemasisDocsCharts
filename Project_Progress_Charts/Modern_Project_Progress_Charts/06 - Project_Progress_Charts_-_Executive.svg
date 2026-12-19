@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Project Progress Charts - Executive</title>
+<desc>donut chart for Project Progress Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#F2E8EC'/>
+<rect x='0' y='0' width='14' height='104' fill='#BE608F'/>
+<text x='52' y='66' font-family='Gabriola' font-size='32' font-weight='bold' fill='#682747'>Project Progress Charts - Executive</text>
+<text x='1150' y='66' text-anchor='end' font-family='Gabriola' font-size='16' fill='#152751'>Donut chart</text>
+<path d='M 420.0 195.0 A 235.0 235.0 0 0 1 653.8 453.3 L 549.4 442.9 A 130.0 130.0 0 0 0 420.0 300.0 Z' fill='#BE608F' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 653.8 453.3 A 235.0 235.0 0 0 1 502.3 650.1 L 465.5 551.8 A 130.0 130.0 0 0 0 549.4 442.9 Z' fill='#C559B3' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 502.3 650.1 A 235.0 235.0 0 0 1 218.1 550.2 L 308.3 496.5 A 130.0 130.0 0 0 0 465.5 551.8 Z' fill='#682747' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 218.1 550.2 A 235.0 235.0 0 0 1 198.3 352.1 L 297.4 386.9 A 130.0 130.0 0 0 0 308.3 496.5 Z' fill='#DBA7C1' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 198.3 352.1 A 235.0 235.0 0 0 1 420.0 195.0 L 420.0 300.0 A 130.0 130.0 0 0 0 297.4 386.9 Z' fill='#A4478D' stroke='#FFFFFF' stroke-width='4'/>
+<text x='420.0' y='418.0' text-anchor='middle' font-family='Gabriola' font-size='32' font-weight='bold' fill='#682747'>158</text>
+<text x='420.0' y='458.0' text-anchor='middle' font-family='Gabriola' font-size='16' fill='#152751'>Total</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#BE608F'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Gabriola' font-size='19' fill='#152751'>North</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Gabriola' font-size='19' font-weight='bold' fill='#682747'>27%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#C559B3'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Gabriola' font-size='19' fill='#152751'>South</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Gabriola' font-size='19' font-weight='bold' fill='#682747'>18%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#682747'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Gabriola' font-size='19' fill='#152751'>East</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Gabriola' font-size='19' font-weight='bold' fill='#682747'>22%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#DBA7C1'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Gabriola' font-size='19' fill='#152751'>West</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Gabriola' font-size='19' font-weight='bold' fill='#682747'>14%</text>
+<rect x='780.0' y='460.0' width='26' height='26' rx='6' fill='#A4478D'/>
+<text x='820.0' y='474.0' dominant-baseline='middle' font-family='Gabriola' font-size='19' fill='#152751'>Central</text>
+<text x='1130' y='474.0' text-anchor='end' dominant-baseline='middle' font-family='Gabriola' font-size='19' font-weight='bold' fill='#682747'>20%</text>
+</svg>

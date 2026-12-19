@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Sales Charts - Classic</title>
+<desc>pie chart for Sales Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E7EDF3'/>
+<rect x='0' y='0' width='14' height='104' fill='#3F7EAB'/>
+<text x='52' y='66' font-family='Dubai' font-size='32' font-weight='bold' fill='#214863'>Sales Charts - Classic</text>
+<text x='1150' y='66' text-anchor='end' font-family='Dubai' font-size='16' fill='#498D79'>Pie chart</text>
+<path d='M 420.0 430.0 L 420.0 195.0 A 235.0 235.0 0 0 1 640.6 348.9 Z' fill='#3F7EAB' stroke='#FFFFFF' stroke-width='4'/>
+<text x='503.4' y='310.5' text-anchor='middle' dominant-baseline='middle' font-family='Dubai' font-size='17' font-weight='bold' fill='#FFFFFF'>19%</text>
+<path d='M 420.0 430.0 L 640.6 348.9 A 235.0 235.0 0 0 1 503.2 649.8 Z' fill='#54BFC9' stroke='#FFFFFF' stroke-width='4'/>
+<text x='552.5' y='490.5' text-anchor='middle' dominant-baseline='middle' font-family='Dubai' font-size='17' font-weight='bold' fill='#FFFFFF'>25%</text>
+<path d='M 420.0 430.0 L 503.2 649.8 A 235.0 235.0 0 0 1 212.2 539.7 Z' fill='#214863' stroke='#FFFFFF' stroke-width='4'/>
+<text x='368.4' y='566.3' text-anchor='middle' dominant-baseline='middle' font-family='Dubai' font-size='17' font-weight='bold' fill='#FFFFFF'>23%</text>
+<path d='M 420.0 430.0 L 212.2 539.7 A 235.0 235.0 0 0 1 420.0 195.0 Z' fill='#95B8D0' stroke='#FFFFFF' stroke-width='4'/>
+<text x='295.2' y='354.8' text-anchor='middle' dominant-baseline='middle' font-family='Dubai' font-size='17' font-weight='bold' fill='#FFFFFF'>33%</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#3F7EAB'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Dubai' font-size='19' fill='#498D79'>Q1</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Dubai' font-size='19' font-weight='bold' fill='#214863'>19%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#54BFC9'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Dubai' font-size='19' fill='#498D79'>Q2</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Dubai' font-size='19' font-weight='bold' fill='#214863'>25%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#214863'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Dubai' font-size='19' fill='#498D79'>Q3</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Dubai' font-size='19' font-weight='bold' fill='#214863'>23%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#95B8D0'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Dubai' font-size='19' fill='#498D79'>Q4</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Dubai' font-size='19' font-weight='bold' fill='#214863'>33%</text>
+</svg>

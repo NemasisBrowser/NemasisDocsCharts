@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Survey Result Charts - Deluxe</title>
+<desc>donut chart for Survey Result Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#F3E7F1'/>
+<rect x='0' y='0' width='14' height='104' fill='#B342A7'/>
+<text x='52' y='66' font-family='SimSun' font-size='32' font-weight='bold' fill='#6B2464'>Survey Result Charts - Deluxe</text>
+<text x='1150' y='66' text-anchor='end' font-family='SimSun' font-size='16' fill='#153751'>Donut chart</text>
+<path d='M 420.0 195.0 A 235.0 235.0 0 0 1 478.4 657.6 L 452.3 555.9 A 130.0 130.0 0 0 0 420.0 300.0 Z' fill='#B342A7' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 478.4 657.6 A 235.0 235.0 0 0 1 189.2 386.0 L 292.3 405.6 A 130.0 130.0 0 0 0 452.3 555.9 Z' fill='#CE64AE' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 189.2 386.0 A 235.0 235.0 0 0 1 306.8 224.1 L 357.4 316.1 A 130.0 130.0 0 0 0 292.3 405.6 Z' fill='#6B2464' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 306.8 224.1 A 235.0 235.0 0 0 1 420.0 195.0 L 420.0 300.0 A 130.0 130.0 0 0 0 357.4 316.1 Z' fill='#D597CE' stroke='#FFFFFF' stroke-width='4'/>
+<text x='420.0' y='418.0' text-anchor='middle' font-family='SimSun' font-size='32' font-weight='bold' fill='#6B2464'>100</text>
+<text x='420.0' y='458.0' text-anchor='middle' font-family='SimSun' font-size='16' fill='#153751'>Total</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#B342A7'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='SimSun' font-size='19' fill='#153751'>Very satisfied</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='SimSun' font-size='19' font-weight='bold' fill='#6B2464'>46%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#CE64AE'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='SimSun' font-size='19' fill='#153751'>Satisfied</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='SimSun' font-size='19' font-weight='bold' fill='#6B2464'>32%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#6B2464'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='SimSun' font-size='19' fill='#153751'>Neutral</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='SimSun' font-size='19' font-weight='bold' fill='#6B2464'>14%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#D597CE'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='SimSun' font-size='19' fill='#153751'>Unsatisfied</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='SimSun' font-size='19' font-weight='bold' fill='#6B2464'>8%</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>KPI Charts - Complete</title>
+<desc>hbar chart for KPI Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E2E3F9'/>
+<rect x='0' y='0' width='14' height='104' fill='#1C37E3'/>
+<text x='52' y='66' font-family='Sans Serif Collection' font-size='32' font-weight='bold' fill='#0D1C82'>KPI Charts - Complete</text>
+<text x='1150' y='66' text-anchor='end' font-family='Sans Serif Collection' font-size='16' fill='#498D84'>Hbar chart</text>
+<text x='220' y='237.2' text-anchor='end' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='17' fill='#498D84'>Q1</text>
+<rect x='240' y='213.2' width='463.3' height='48.0' rx='8' fill='#1C37E3'/>
+<text x='715.3' y='237.2' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='16' font-weight='bold' fill='#0D1C82'>32</text>
+<text x='220' y='363.8' text-anchor='end' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='17' fill='#498D84'>Q2</text>
+<rect x='240' y='339.8' width='593.6' height='48.0' rx='8' fill='#9898F6'/>
+<text x='845.6' y='363.8' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='16' font-weight='bold' fill='#0D1C82'>41</text>
+<text x='220' y='490.2' text-anchor='end' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='17' fill='#498D84'>Q3</text>
+<rect x='240' y='466.2' width='550.2' height='48.0' rx='8' fill='#0D1C82'/>
+<text x='802.2' y='490.2' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='16' font-weight='bold' fill='#0D1C82'>38</text>
+<text x='220' y='616.8' text-anchor='end' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='17' fill='#498D84'>Q4</text>
+<rect x='240' y='592.8' width='781.8' height='48.0' rx='8' fill='#8291EF'/>
+<text x='1033.8' y='616.8' dominant-baseline='middle' font-family='Sans Serif Collection' font-size='16' font-weight='bold' fill='#0D1C82'>54</text>
+<line x1='240' y1='174.0' x2='240' y2='680.0' stroke='#0D1C82' stroke-width='3'/>
+</svg>

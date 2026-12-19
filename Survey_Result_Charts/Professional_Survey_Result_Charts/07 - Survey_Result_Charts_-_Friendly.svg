@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Survey Result Charts - Friendly</title>
+<desc>stacked chart for Survey Result Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EDF2E9'/>
+<rect x='0' y='0' width='14' height='104' fill='#6E9640'/>
+<text x='52' y='66' font-family='Monotype Corsiva' font-size='32' font-weight='bold' fill='#3A511F'>Survey Result Charts - Friendly</text>
+<text x='1150' y='66' text-anchor='end' font-family='Monotype Corsiva' font-size='16' fill='#8D7D49'>Stacked chart</text>
+<line x1='130.0' y1='174.0' x2='1110.0' y2='174.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='174.0' text-anchor='end' dominant-baseline='middle' font-family='Monotype Corsiva' font-size='13' fill='#6B7280'>52.9</text>
+<line x1='130.0' y1='300.5' x2='1110.0' y2='300.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='300.5' text-anchor='end' dominant-baseline='middle' font-family='Monotype Corsiva' font-size='13' fill='#6B7280'>39.7</text>
+<line x1='130.0' y1='427.0' x2='1110.0' y2='427.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Monotype Corsiva' font-size='13' fill='#6B7280'>26.4</text>
+<line x1='130.0' y1='553.5' x2='1110.0' y2='553.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='553.5' text-anchor='end' dominant-baseline='middle' font-family='Monotype Corsiva' font-size='13' fill='#6B7280'>13.2</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='680.0' text-anchor='end' dominant-baseline='middle' font-family='Monotype Corsiva' font-size='13' fill='#6B7280'>0</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#3A511F' stroke-width='3'/>
+<rect x='204.5' y='240.0' width='96.0' height='440.0' rx='4' fill='#6E9640'/>
+<rect x='204.5' y='-15.4' width='96.0' height='255.4' rx='4' fill='#7EC25B'/>
+<text x='252.5' y='-25.4' text-anchor='middle' font-family='Monotype Corsiva' font-size='15' font-weight='bold' fill='#3A511F'>72.7</text>
+<text x='252.5' y='712.0' text-anchor='middle' font-family='Monotype Corsiva' font-size='16' fill='#8D7D49'>Very satisfied</text>
+<rect x='449.5' y='373.9' width='96.0' height='306.1' rx='4' fill='#6E9640'/>
+<rect x='449.5' y='178.8' width='96.0' height='195.1' rx='4' fill='#7EC25B'/>
+<text x='497.5' y='168.8' text-anchor='middle' font-family='Monotype Corsiva' font-size='15' font-weight='bold' fill='#3A511F'>52.4</text>
+<text x='497.5' y='712.0' text-anchor='middle' font-family='Monotype Corsiva' font-size='16' fill='#8D7D49'>Satisfied</text>
+<rect x='694.5' y='546.1' width='96.0' height='133.9' rx='4' fill='#6E9640'/>
+<rect x='694.5' y='428.4' width='96.0' height='117.7' rx='4' fill='#7EC25B'/>
+<text x='742.5' y='418.4' text-anchor='middle' font-family='Monotype Corsiva' font-size='15' font-weight='bold' fill='#3A511F'>26.3</text>
+<text x='742.5' y='712.0' text-anchor='middle' font-family='Monotype Corsiva' font-size='16' fill='#8D7D49'>Neutral</text>
+<rect x='939.5' y='603.5' width='96.0' height='76.5' rx='4' fill='#6E9640'/>
+<rect x='939.5' y='511.7' width='96.0' height='91.8' rx='4' fill='#7EC25B'/>
+<text x='987.5' y='501.7' text-anchor='middle' font-family='Monotype Corsiva' font-size='15' font-weight='bold' fill='#3A511F'>17.6</text>
+<text x='987.5' y='712.0' text-anchor='middle' font-family='Monotype Corsiva' font-size='16' fill='#8D7D49'>Unsatisfied</text>
+<rect x='880' y='96' width='20' height='20' rx='4' fill='#6E9640'/>
+<text x='908' y='106' dominant-baseline='middle' font-family='Monotype Corsiva' font-size='15' fill='#8D7D49'>Part A</text>
+<rect x='1000' y='96' width='20' height='20' rx='4' fill='#7EC25B'/>
+<text x='1028' y='106' dominant-baseline='middle' font-family='Monotype Corsiva' font-size='15' fill='#8D7D49'>Part B</text>
+</svg>

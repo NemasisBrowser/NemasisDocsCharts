@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Donut Charts - Custom</title>
+<desc>donut chart for Donut Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E6F1F4'/>
+<rect x='0' y='0' width='14' height='104' fill='#3196A5'/>
+<text x='52' y='66' font-family='Playbill' font-size='32' font-weight='bold' fill='#185059'>Donut Charts - Custom</text>
+<text x='1150' y='66' text-anchor='end' font-family='Playbill' font-size='16' fill='#498D52'>Donut chart</text>
+<path d='M 420.0 195.0 A 235.0 235.0 0 0 1 653.8 453.3 L 549.4 442.9 A 130.0 130.0 0 0 0 420.0 300.0 Z' fill='#3196A5' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 653.8 453.3 A 235.0 235.0 0 0 1 502.3 650.1 L 465.5 551.8 A 130.0 130.0 0 0 0 549.4 442.9 Z' fill='#4BA5D2' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 502.3 650.1 A 235.0 235.0 0 0 1 218.1 550.2 L 308.3 496.5 A 130.0 130.0 0 0 0 465.5 551.8 Z' fill='#185059' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 218.1 550.2 A 235.0 235.0 0 0 1 198.3 352.1 L 297.4 386.9 A 130.0 130.0 0 0 0 308.3 496.5 Z' fill='#8DC5CD' stroke='#FFFFFF' stroke-width='4'/>
+<path d='M 198.3 352.1 A 235.0 235.0 0 0 1 420.0 195.0 L 420.0 300.0 A 130.0 130.0 0 0 0 297.4 386.9 Z' fill='#3987A7' stroke='#FFFFFF' stroke-width='4'/>
+<text x='420.0' y='418.0' text-anchor='middle' font-family='Playbill' font-size='32' font-weight='bold' fill='#185059'>158</text>
+<text x='420.0' y='458.0' text-anchor='middle' font-family='Playbill' font-size='16' fill='#498D52'>Total</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#3196A5'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Playbill' font-size='19' fill='#498D52'>North</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Playbill' font-size='19' font-weight='bold' fill='#185059'>27%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#4BA5D2'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Playbill' font-size='19' fill='#498D52'>South</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Playbill' font-size='19' font-weight='bold' fill='#185059'>18%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#185059'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Playbill' font-size='19' fill='#498D52'>East</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Playbill' font-size='19' font-weight='bold' fill='#185059'>22%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#8DC5CD'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Playbill' font-size='19' fill='#498D52'>West</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Playbill' font-size='19' font-weight='bold' fill='#185059'>14%</text>
+<rect x='780.0' y='460.0' width='26' height='26' rx='6' fill='#3987A7'/>
+<text x='820.0' y='474.0' dominant-baseline='middle' font-family='Playbill' font-size='19' fill='#498D52'>Central</text>
+<text x='1130' y='474.0' text-anchor='end' dominant-baseline='middle' font-family='Playbill' font-size='19' font-weight='bold' fill='#185059'>20%</text>
+</svg>

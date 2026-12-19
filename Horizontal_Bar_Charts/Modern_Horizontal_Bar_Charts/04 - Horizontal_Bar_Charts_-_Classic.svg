@@ -1,0 +1,25 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Horizontal Bar Charts - Classic</title>
+<desc>hbar chart for Horizontal Bar Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E1EEF9'/>
+<rect x='0' y='0' width='14' height='104' fill='#136EAE'/>
+<text x='52' y='66' font-family='Copperplate Gothic Light' font-size='32' font-weight='bold' fill='#073454'>Horizontal Bar Charts - Classic</text>
+<text x='1150' y='66' text-anchor='end' font-family='Copperplate Gothic Light' font-size='16' fill='#498D69'>Hbar chart</text>
+<text x='220' y='224.6' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='17' fill='#498D69'>North</text>
+<rect x='240' y='200.6' width='781.8' height='48.0' rx='8' fill='#136EAE'/>
+<text x='1033.8' y='224.6' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='16' font-weight='bold' fill='#073454'>42</text>
+<text x='220' y='325.8' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='17' fill='#498D69'>South</text>
+<rect x='240' y='301.8' width='521.2' height='48.0' rx='8' fill='#97ACF7'/>
+<text x='773.2' y='325.8' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='16' font-weight='bold' fill='#073454'>28</text>
+<text x='220' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='17' fill='#498D69'>East</text>
+<rect x='240' y='403.0' width='651.5' height='48.0' rx='8' fill='#073454'/>
+<text x='903.5' y='427.0' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='16' font-weight='bold' fill='#073454'>35</text>
+<text x='220' y='528.2' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='17' fill='#498D69'>West</text>
+<rect x='240' y='504.2' width='409.5' height='48.0' rx='8' fill='#7DAFD2'/>
+<text x='661.5' y='528.2' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='16' font-weight='bold' fill='#073454'>22</text>
+<text x='220' y='629.4' text-anchor='end' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='17' fill='#498D69'>Central</text>
+<rect x='240' y='605.4' width='577.1' height='48.0' rx='8' fill='#6482BD'/>
+<text x='829.1' y='629.4' dominant-baseline='middle' font-family='Copperplate Gothic Light' font-size='16' font-weight='bold' fill='#073454'>31</text>
+<line x1='240' y1='174.0' x2='240' y2='680.0' stroke='#073454' stroke-width='3'/>
+</svg>

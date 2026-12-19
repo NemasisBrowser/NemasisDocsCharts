@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Growth Charts - Detailed</title>
+<desc>radar chart for Growth Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#E9EEF2'/>
+<rect x='0' y='0' width='14' height='104' fill='#4685A4'/>
+<text x='52' y='66' font-family='Kristen ITC' font-size='32' font-weight='bold' fill='#254C5F'>Growth Charts - Detailed</text>
+<text x='1150' y='66' text-anchor='end' font-family='Kristen ITC' font-size='16' fill='#841F33'>Radar chart</text>
+<polygon points='600.0,381.2 658.8,440.0 600.0,498.8 541.2,440.0' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<polygon points='600.0,322.5 717.5,440.0 600.0,557.5 482.5,440.0' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<polygon points='600.0,263.8 776.2,440.0 600.0,616.2 423.8,440.0' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<polygon points='600.0,205.0 835.0,440.0 600.0,675.0 365.0,440.0' fill='none' stroke='#D1D5DB' stroke-width='2'/>
+<line x1='600.0' y1='440.0' x2='600.0' y2='205.0' stroke='#D1D5DB' stroke-width='2'/>
+<text x='600.0' y='163.0' text-anchor='middle' dominant-baseline='middle' font-family='Kristen ITC' font-size='17' fill='#841F33'>Q1</text>
+<line x1='600.0' y1='440.0' x2='835.0' y2='440.0' stroke='#D1D5DB' stroke-width='2'/>
+<text x='881.0' y='440.0' text-anchor='start' dominant-baseline='middle' font-family='Kristen ITC' font-size='17' fill='#841F33'>Q2</text>
+<line x1='600.0' y1='440.0' x2='600.0' y2='675.0' stroke='#D1D5DB' stroke-width='2'/>
+<text x='600.0' y='717.0' text-anchor='middle' dominant-baseline='middle' font-family='Kristen ITC' font-size='17' fill='#841F33'>Q3</text>
+<line x1='600.0' y1='440.0' x2='365.0' y2='440.0' stroke='#D1D5DB' stroke-width='2'/>
+<text x='319.0' y='440.0' text-anchor='end' dominant-baseline='middle' font-family='Kristen ITC' font-size='17' fill='#841F33'>Q4</text>
+<polygon points='600.0,313.4 762.2,440.0 600.0,590.3 386.4,440.0' fill='#4685A4' fill-opacity='0.35' stroke='#4685A4' stroke-width='5'/>
+<circle cx='600.0' cy='313.4' r='9' fill='#A6C4DE' stroke='#FFFFFF' stroke-width='3'/>
+<circle cx='762.2' cy='440.0' r='9' fill='#A6C4DE' stroke='#FFFFFF' stroke-width='3'/>
+<circle cx='600.0' cy='590.3' r='9' fill='#A6C4DE' stroke='#FFFFFF' stroke-width='3'/>
+<circle cx='386.4' cy='440.0' r='9' fill='#A6C4DE' stroke='#FFFFFF' stroke-width='3'/>
+</svg>

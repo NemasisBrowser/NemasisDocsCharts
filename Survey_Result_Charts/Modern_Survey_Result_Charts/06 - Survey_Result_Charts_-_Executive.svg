@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Survey Result Charts - Executive</title>
+<desc>pie chart for Survey Result Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#F5EEE6'/>
+<rect x='0' y='0' width='14' height='104' fill='#9F622D'/>
+<text x='52' y='66' font-family='Gill Sans MT' font-size='32' font-weight='bold' fill='#523114'>Survey Result Charts - Executive</text>
+<text x='1150' y='66' text-anchor='end' font-family='Gill Sans MT' font-size='16' fill='#151951'>Pie chart</text>
+<path d='M 420.0 430.0 L 420.0 195.0 A 235.0 235.0 0 0 1 478.4 657.6 Z' fill='#9F622D' stroke='#FFFFFF' stroke-width='4'/>
+<text x='564.6' y='411.7' text-anchor='middle' dominant-baseline='middle' font-family='Gill Sans MT' font-size='17' font-weight='bold' fill='#FFFFFF'>46%</text>
+<path d='M 420.0 430.0 L 478.4 657.6 A 235.0 235.0 0 0 1 189.2 386.0 Z' fill='#E2BC83' stroke='#FFFFFF' stroke-width='4'/>
+<text x='320.3' y='536.2' text-anchor='middle' dominant-baseline='middle' font-family='Gill Sans MT' font-size='17' font-weight='bold' fill='#FFFFFF'>32%</text>
+<path d='M 420.0 430.0 L 189.2 386.0 A 235.0 235.0 0 0 1 306.8 224.1 Z' fill='#523114' stroke='#FFFFFF' stroke-width='4'/>
+<text x='302.1' y='344.4' text-anchor='middle' dominant-baseline='middle' font-family='Gill Sans MT' font-size='17' font-weight='bold' fill='#FFFFFF'>14%</text>
+<path d='M 420.0 430.0 L 306.8 224.1 A 235.0 235.0 0 0 1 420.0 195.0 Z' fill='#CAA88B' stroke='#FFFFFF' stroke-width='4'/>
+<text x='383.8' y='288.9' text-anchor='middle' dominant-baseline='middle' font-family='Gill Sans MT' font-size='17' font-weight='bold' fill='#FFFFFF'>8%</text>
+<rect x='780.0' y='236.0' width='26' height='26' rx='6' fill='#9F622D'/>
+<text x='820.0' y='250.0' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' fill='#151951'>Very satisfied</text>
+<text x='1130' y='250.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' font-weight='bold' fill='#523114'>46%</text>
+<rect x='780.0' y='292.0' width='26' height='26' rx='6' fill='#E2BC83'/>
+<text x='820.0' y='306.0' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' fill='#151951'>Satisfied</text>
+<text x='1130' y='306.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' font-weight='bold' fill='#523114'>32%</text>
+<rect x='780.0' y='348.0' width='26' height='26' rx='6' fill='#523114'/>
+<text x='820.0' y='362.0' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' fill='#151951'>Neutral</text>
+<text x='1130' y='362.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' font-weight='bold' fill='#523114'>14%</text>
+<rect x='780.0' y='404.0' width='26' height='26' rx='6' fill='#CAA88B'/>
+<text x='820.0' y='418.0' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' fill='#151951'>Unsatisfied</text>
+<text x='1130' y='418.0' text-anchor='end' dominant-baseline='middle' font-family='Gill Sans MT' font-size='19' font-weight='bold' fill='#523114'>8%</text>
+</svg>

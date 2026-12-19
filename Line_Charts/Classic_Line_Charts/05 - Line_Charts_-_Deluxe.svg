@@ -1,0 +1,36 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'>
+<title>Line Charts - Deluxe</title>
+<desc>line chart for Line Charts</desc>
+<rect width='1200' height='800' fill='#FFFFFF'/>
+<rect x='0' y='0' width='1200' height='104' fill='#EDF6E4'/>
+<rect x='0' y='0' width='14' height='104' fill='#60981F'/>
+<text x='52' y='66' font-family='Niagara Engraved' font-size='32' font-weight='bold' fill='#2B450C'>Line Charts - Deluxe</text>
+<text x='1150' y='66' text-anchor='end' font-family='Niagara Engraved' font-size='16' fill='#514515'>Line chart</text>
+<line x1='130.0' y1='174.0' x2='1110.0' y2='174.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='174.0' text-anchor='end' dominant-baseline='middle' font-family='Niagara Engraved' font-size='13' fill='#6B7280'>48.3</text>
+<line x1='130.0' y1='300.5' x2='1110.0' y2='300.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='300.5' text-anchor='end' dominant-baseline='middle' font-family='Niagara Engraved' font-size='13' fill='#6B7280'>36.2</text>
+<line x1='130.0' y1='427.0' x2='1110.0' y2='427.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='427.0' text-anchor='end' dominant-baseline='middle' font-family='Niagara Engraved' font-size='13' fill='#6B7280'>24.1</text>
+<line x1='130.0' y1='553.5' x2='1110.0' y2='553.5' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='553.5' text-anchor='end' dominant-baseline='middle' font-family='Niagara Engraved' font-size='13' fill='#6B7280'>12.1</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#E5E7EB' stroke-width='1.5'/>
+<text x='116.0' y='680.0' text-anchor='end' dominant-baseline='middle' font-family='Niagara Engraved' font-size='13' fill='#6B7280'>0</text>
+<line x1='130.0' y1='680.0' x2='1110.0' y2='680.0' stroke='#2B450C' stroke-width='3'/>
+<polyline points='170.0,240.0 395.0,386.7 620.0,313.3 845.0,449.5 1070.0,355.2' fill='none' stroke='#60981F' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='170.0' cy='240.0' r='10' fill='#60981F' stroke='#FFFFFF' stroke-width='3'/>
+<text x='170.0' y='218.0' text-anchor='middle' font-family='Niagara Engraved' font-size='15' font-weight='bold' fill='#2B450C'>42</text>
+<text x='170.0' y='712.0' text-anchor='middle' font-family='Niagara Engraved' font-size='16' fill='#514515'>North</text>
+<circle cx='395.0' cy='386.7' r='10' fill='#9FEFB0' stroke='#FFFFFF' stroke-width='3'/>
+<text x='395.0' y='364.7' text-anchor='middle' font-family='Niagara Engraved' font-size='15' font-weight='bold' fill='#2B450C'>28</text>
+<text x='395.0' y='712.0' text-anchor='middle' font-family='Niagara Engraved' font-size='16' fill='#514515'>South</text>
+<circle cx='620.0' cy='313.3' r='10' fill='#2B450C' stroke='#FFFFFF' stroke-width='3'/>
+<text x='620.0' y='291.3' text-anchor='middle' font-family='Niagara Engraved' font-size='15' font-weight='bold' fill='#2B450C'>35</text>
+<text x='620.0' y='712.0' text-anchor='middle' font-family='Niagara Engraved' font-size='16' fill='#514515'>East</text>
+<circle cx='845.0' cy='449.5' r='10' fill='#A7C683' stroke='#FFFFFF' stroke-width='3'/>
+<text x='845.0' y='427.5' text-anchor='middle' font-family='Niagara Engraved' font-size='15' font-weight='bold' fill='#2B450C'>22</text>
+<text x='845.0' y='712.0' text-anchor='middle' font-family='Niagara Engraved' font-size='16' fill='#514515'>West</text>
+<circle cx='1070.0' cy='355.2' r='10' fill='#76B376' stroke='#FFFFFF' stroke-width='3'/>
+<text x='1070.0' y='333.2' text-anchor='middle' font-family='Niagara Engraved' font-size='15' font-weight='bold' fill='#2B450C'>31</text>
+<text x='1070.0' y='712.0' text-anchor='middle' font-family='Niagara Engraved' font-size='16' fill='#514515'>Central</text>
+</svg>
